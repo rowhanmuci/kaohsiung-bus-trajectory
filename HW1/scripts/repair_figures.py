@@ -504,6 +504,7 @@ def route_validation(chk):
 
 
 def main():
+    FIG.mkdir(parents=True, exist_ok=True)
     params = json.loads((REPORT / "repair_params.json").read_text(encoding="utf-8"))
     summ = pd.read_csv(REPORT / "repair_eval_summary.csv")
     errs = pd.read_parquet(REPORT / "repair_eval_errors.parquet")

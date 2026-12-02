@@ -29,6 +29,7 @@ HW1/design_B_cameras.csv
 
 # Data: raw crawls, processed tables and OSM networks (large; rebuilt by the scripts)
 HW1/data/
+Final/project/data/
 *.parquet
 *.graphml
 
@@ -41,6 +42,17 @@ HW1/report/formulas/
 HW1/report/v[0-9]*/
 HW1/report/*.txt
 HW1/report/route_shape_paths.csv
+HW2/report/figures/
+Final/paper/figures/
+Final/paper/formulas/
+Final/project/UniTraj/
 
 # Our own experiment notes
 HW1/EXPERIMENT_LOG.md
+Final/paper/UniTraj_notes.md
+
+# Submission archives
+*.zip
+
+fig/
+時空資料庫_複習_Ch1-5.md

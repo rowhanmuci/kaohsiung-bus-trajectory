@@ -2,6 +2,9 @@
 .env
 .env.*
 
+# Personal details (name, student ID) read by the slide builders and HW1/submission/make_zip.py
+personal.json
+
 # Course slides and papers
 *.pdf
 

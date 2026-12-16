@@ -1,0 +1,20 @@
+{
+  "name": "T500_KE1",
+  "init": "pretrained",
+  "dt_scale": 20.0,
+  "init_from": "F150_E1_lr1e-3",
+  "loss": "dist",
+  "lr": 3e-05,
+  "warmup_epochs": 1.0,
+  "clip": 1.0,
+  "weight_decay": 0.01,
+  "batch": 64,
+  "epochs": 60,
+  "patience": 60,
+  "data": "trips_taipei.pkl",
+  "all_trips": false,
+  "max_train": 500,
+  "epoch_steps": 181,
+  "seed": 0,
+  "n_train": 500
+}

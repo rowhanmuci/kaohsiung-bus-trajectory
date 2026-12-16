@@ -1,0 +1,654 @@
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[T_E1] 11,567 training trips; epoch 0 (before training): tune MAE 189.9 m {2: 114.0, 4: 174.8, 8: 280.9}
+[T_E1] epoch 1: loss 2.95026, tune MAE 518.2 m {2: 497.0, 4: 507.6, 8: 550.2}
+[T_E1] epoch 2: loss 5.23939, tune MAE 738.7 m {2: 717.1, 4: 727.2, 8: 771.9}
+[T_E1] epoch 3: loss 3.71173, tune MAE 350.4 m {2: 317.9, 4: 330.7, 8: 402.7}
+[T_E1] epoch 4: loss 3.85697, tune MAE 325.5 m {2: 277.1, 4: 315.7, 8: 383.7}
+[T_E1] epoch 5: loss 3.95067, tune MAE 280.1 m {2: 232.2, 4: 260.3, 8: 347.7}
+[T_E1] epoch 6: loss 3.38818, tune MAE 279.4 m {2: 226.7, 4: 262.8, 8: 348.8}
+[T_E1] epoch 7: loss 2.99211, tune MAE 335.5 m {2: 301.3, 4: 322.8, 8: 382.3}
+[T_E1] epoch 8: loss 2.84038, tune MAE 424.4 m {2: 370.9, 4: 403.1, 8: 499.1}
+[T_E1] epoch 9: loss 2.92222, tune MAE 318.1 m {2: 272.8, 4: 302.4, 8: 379.0}
+[T_E1] epoch 10: loss 2.65341, tune MAE 272.1 m {2: 220.7, 4: 253.8, 8: 341.8}
+[T_E1] epoch 11: loss 2.45841, tune MAE 304.4 m {2: 262.2, 4: 293.3, 8: 357.7}
+[T_E1] epoch 12: loss 3.01389, tune MAE 421.7 m {2: 386.1, 4: 410.0, 8: 468.9}
+[T_E1] epoch 13: loss 2.80088, tune MAE 310.7 m {2: 264.4, 4: 296.0, 8: 371.6}
+[T_E1] epoch 14: loss 2.49828, tune MAE 296.5 m {2: 255.2, 4: 284.0, 8: 350.2}
+[T_E1] epoch 15: loss 2.41198, tune MAE 212.5 m {2: 145.6, 4: 195.3, 8: 296.7}
+[T_E1] epoch 16: loss 2.31516, tune MAE 322.0 m {2: 281.5, 4: 310.5, 8: 374.1}
+[T_E1] epoch 17: loss 2.78712, tune MAE 221.4 m {2: 155.7, 4: 202.5, 8: 306.1}
+[T_E1] epoch 18: loss 2.32966, tune MAE 261.4 m {2: 200.0, 4: 245.2, 8: 339.0}
+[T_E1] epoch 19: loss 2.21421, tune MAE 222.6 m {2: 159.0, 4: 205.4, 8: 303.3}
+[T_E1] epoch 20: loss 2.09769, tune MAE 217.4 m {2: 155.0, 4: 198.6, 8: 298.8}
+[T_E1] epoch 21: loss 2.26767, tune MAE 231.1 m {2: 172.2, 4: 212.7, 8: 308.4}
+[T_E1] epoch 22: loss 2.23659, tune MAE 226.9 m {2: 161.2, 4: 208.3, 8: 311.1}
+[T_E1] epoch 23: loss 2.22869, tune MAE 235.5 m {2: 179.7, 4: 218.6, 8: 308.3}
+[T_E1] epoch 24: loss 2.16843, tune MAE 239.9 m {2: 180.3, 4: 221.9, 8: 317.5}
+[T_E1] epoch 25: loss 2.18115, tune MAE 230.7 m {2: 169.7, 4: 214.8, 8: 307.5}
+[T_E1] epoch 26: loss 2.32088, tune MAE 266.7 m {2: 221.9, 4: 253.2, 8: 324.9}
+[T_E1] epoch 27: loss 2.02470, tune MAE 216.0 m {2: 156.3, 4: 199.8, 8: 291.9}
+[T_E1] epoch 28: loss 2.16953, tune MAE 213.0 m {2: 149.4, 4: 195.4, 8: 294.1}
+[T_E1] epoch 29: loss 2.13074, tune MAE 206.0 m {2: 142.7, 4: 189.1, 8: 286.2}
+[T_E1] epoch 30: loss 1.90619, tune MAE 186.7 m {2: 114.8, 4: 170.8, 8: 274.5} *
+[T_E1] epoch 31: loss 2.17400, tune MAE 202.8 m {2: 135.2, 4: 186.3, 8: 286.9}
+[T_E1] epoch 32: loss 1.99746, tune MAE 242.8 m {2: 187.8, 4: 226.4, 8: 314.2}
+[T_E1] epoch 33: loss 2.04032, tune MAE 217.8 m {2: 154.0, 4: 201.7, 8: 297.6}
+[T_E1] epoch 34: loss 1.90783, tune MAE 200.9 m {2: 134.0, 4: 184.1, 8: 284.6}
+[T_E1] epoch 35: loss 1.93343, tune MAE 220.5 m {2: 156.7, 4: 201.4, 8: 303.5}
+[T_E1] epoch 36: loss 1.82504, tune MAE 189.1 m {2: 118.7, 4: 172.9, 8: 275.8}
+[T_E1] epoch 37: loss 1.92508, tune MAE 195.6 m {2: 129.3, 4: 179.6, 8: 277.8}
+[T_E1] epoch 38: loss 1.95624, tune MAE 237.0 m {2: 182.6, 4: 221.7, 8: 306.7}
+[T_E1] epoch 39: loss 1.92120, tune MAE 186.5 m {2: 114.5, 4: 169.4, 8: 275.6} *
+[T_E1] epoch 40: loss 2.07138, tune MAE 286.0 m {2: 232.2, 4: 270.4, 8: 355.4}
+[T_E1] epoch 41: loss 1.94864, tune MAE 193.4 m {2: 123.1, 4: 176.3, 8: 280.7}
+[T_E1] epoch 42: loss 1.74764, tune MAE 198.8 m {2: 132.1, 4: 183.6, 8: 280.5}
+[T_E1] epoch 43: loss 1.82182, tune MAE 205.6 m {2: 141.7, 4: 189.9, 8: 285.1}
+[T_E1] epoch 44: loss 1.85468, tune MAE 191.8 m {2: 122.9, 4: 174.8, 8: 277.7}
+[T_E1] epoch 45: loss 1.83987, tune MAE 196.0 m {2: 126.9, 4: 179.9, 8: 281.1}
+[T_E1] epoch 46: loss 1.96272, tune MAE 209.1 m {2: 145.2, 4: 188.5, 8: 293.5}
+[T_E1] epoch 47: loss 1.78785, tune MAE 201.2 m {2: 135.5, 4: 184.0, 8: 284.2}
+[T_E1] epoch 48: loss 1.82929, tune MAE 204.9 m {2: 136.3, 4: 188.7, 8: 289.6}
+[T_E1] epoch 49: loss 1.87563, tune MAE 188.9 m {2: 115.2, 4: 171.1, 8: 280.3}
+[T_E1] epoch 50: loss 1.84427, tune MAE 200.1 m {2: 134.9, 4: 183.4, 8: 281.9}
+[T_E1] epoch 51: loss 1.72827, tune MAE 197.8 m {2: 128.4, 4: 181.1, 8: 283.9}
+[T_E1] epoch 52: loss 1.87484, tune MAE 200.7 m {2: 134.2, 4: 183.9, 8: 284.1}
+[T_E1] epoch 53: loss 1.79864, tune MAE 207.1 m {2: 146.6, 4: 190.0, 8: 284.7}
+[T_E1] epoch 54: loss 1.72256, tune MAE 184.8 m {2: 114.7, 4: 168.6, 8: 271.2} *
+[T_E1] epoch 55: loss 1.84408, tune MAE 203.6 m {2: 138.9, 4: 186.1, 8: 285.9}
+[T_E1] epoch 56: loss 1.80053, tune MAE 187.0 m {2: 116.3, 4: 170.1, 8: 274.6}
+[T_E1] epoch 57: loss 1.82727, tune MAE 198.6 m {2: 132.2, 4: 180.8, 8: 282.9}
+[T_E1] epoch 58: loss 1.83954, tune MAE 191.3 m {2: 123.1, 4: 174.4, 8: 276.3}
+[T_E1] epoch 59: loss 1.73084, tune MAE 195.5 m {2: 125.2, 4: 178.1, 8: 283.1}
+[T_E1] epoch 60: loss 1.77291, tune MAE 202.0 m {2: 137.1, 4: 186.8, 8: 282.1}
+[T_E1] epoch 61: loss 1.75139, tune MAE 188.5 m {2: 120.6, 4: 172.4, 8: 272.4}
+[T_E1] epoch 62: loss 1.71376, tune MAE 205.1 m {2: 140.9, 4: 188.7, 8: 285.8}
+[T_E1] epoch 63: loss 1.69592, tune MAE 182.3 m {2: 112.5, 4: 165.1, 8: 269.1} *
+[T_E1] epoch 64: loss 1.72969, tune MAE 205.8 m {2: 144.8, 4: 187.1, 8: 285.4}
+[T_E1] epoch 65: loss 1.67879, tune MAE 204.1 m {2: 143.1, 4: 187.2, 8: 282.0}
+[T_E1] epoch 66: loss 1.75817, tune MAE 213.2 m {2: 150.6, 4: 196.9, 8: 292.3}
+[T_E1] epoch 67: loss 1.78917, tune MAE 203.7 m {2: 134.3, 4: 185.3, 8: 291.3}
+[T_E1] epoch 68: loss 1.79851, tune MAE 190.7 m {2: 121.8, 4: 173.5, 8: 276.9}
+[T_E1] epoch 69: loss 1.72569, tune MAE 189.4 m {2: 118.9, 4: 172.9, 8: 276.5}
+[T_E1] epoch 70: loss 1.66303, tune MAE 185.7 m {2: 118.2, 4: 168.2, 8: 270.6}
+[T_E1] epoch 71: loss 1.71437, tune MAE 180.6 m {2: 107.9, 4: 163.9, 8: 270.1} *
+[T_E1] epoch 72: loss 1.75614, tune MAE 178.5 m {2: 106.3, 4: 162.6, 8: 266.7} *
+[T_E1] epoch 73: loss 1.74333, tune MAE 186.8 m {2: 119.1, 4: 170.8, 8: 270.5}
+[T_E1] epoch 74: loss 1.68749, tune MAE 191.4 m {2: 127.1, 4: 175.2, 8: 271.8}
+[T_E1] epoch 75: loss 1.78152, tune MAE 176.4 m {2: 104.0, 4: 160.2, 8: 265.0} *
+[T_E1] epoch 76: loss 1.64451, tune MAE 186.3 m {2: 117.6, 4: 170.6, 8: 270.7}
+[T_E1] epoch 77: loss 1.64887, tune MAE 209.4 m {2: 146.5, 4: 193.5, 8: 288.3}
+[T_E1] epoch 78: loss 1.70270, tune MAE 188.9 m {2: 118.2, 4: 172.1, 8: 276.2}
+[T_E1] epoch 79: loss 1.64212, tune MAE 196.8 m {2: 130.6, 4: 181.6, 8: 278.2}
+[T_E1] epoch 80: loss 1.73871, tune MAE 185.1 m {2: 114.6, 4: 169.2, 8: 271.5}
+[T_E1] epoch 81: loss 1.65057, tune MAE 187.9 m {2: 119.4, 4: 172.5, 8: 271.8}
+[T_E1] epoch 82: loss 1.67348, tune MAE 189.6 m {2: 120.8, 4: 173.0, 8: 275.0}
+[T_E1] epoch 83: loss 1.65792, tune MAE 177.4 m {2: 106.5, 4: 161.1, 8: 264.6}
+[T_E1] epoch 84: loss 1.65773, tune MAE 186.5 m {2: 117.7, 4: 170.2, 8: 271.5}
+[T_E1] epoch 85: loss 1.58759, tune MAE 183.2 m {2: 113.2, 4: 168.1, 8: 268.4}
+[T_E1] epoch 86: loss 1.58657, tune MAE 180.5 m {2: 108.1, 4: 164.0, 8: 269.5}
+[T_E1] epoch 87: loss 1.61829, tune MAE 188.8 m {2: 119.3, 4: 171.3, 8: 275.8}
+[T_E1] epoch 88: loss 1.68323, tune MAE 177.2 m {2: 104.3, 4: 161.1, 8: 266.3}
+[T_E1] epoch 89: loss 1.63695, tune MAE 189.9 m {2: 122.8, 4: 172.9, 8: 273.9}
+[T_E1] epoch 90: loss 1.62916, tune MAE 181.1 m {2: 108.9, 4: 164.8, 8: 269.5}
+[T_E1] epoch 91: loss 1.61569, tune MAE 178.3 m {2: 105.2, 4: 161.9, 8: 267.8}
+[T_E1] epoch 92: loss 1.60958, tune MAE 181.2 m {2: 110.6, 4: 164.6, 8: 268.4}
+[T_E1] epoch 93: loss 1.58370, tune MAE 192.2 m {2: 121.2, 4: 173.8, 8: 281.5}
+[T_E1] epoch 94: loss 1.59501, tune MAE 181.5 m {2: 110.3, 4: 164.8, 8: 269.5}
+[T_E1] epoch 95: loss 1.58204, tune MAE 179.1 m {2: 108.3, 4: 162.3, 8: 266.6}
+[T_E1] epoch 96: loss 1.63593, tune MAE 180.3 m {2: 110.1, 4: 163.7, 8: 267.2}
+[T_E1] epoch 97: loss 1.55637, tune MAE 180.1 m {2: 107.2, 4: 163.3, 8: 269.8}
+[T_E1] epoch 98: loss 1.57283, tune MAE 181.6 m {2: 112.0, 4: 165.6, 8: 267.1}
+[T_E1] epoch 99: loss 1.62031, tune MAE 180.2 m {2: 108.6, 4: 164.3, 8: 267.7}
+[T_E1] epoch 100: loss 1.59676, tune MAE 184.5 m {2: 113.6, 4: 167.4, 8: 272.4}
+[T_E1] epoch 101: loss 1.57712, tune MAE 179.7 m {2: 108.9, 4: 163.7, 8: 266.7}
+[T_E1] epoch 102: loss 1.59440, tune MAE 180.2 m {2: 107.9, 4: 162.6, 8: 270.0}
+[T_E1] epoch 103: loss 1.54278, tune MAE 182.6 m {2: 110.9, 4: 166.1, 8: 270.9}
+[T_E1] epoch 104: loss 1.60290, tune MAE 181.3 m {2: 109.9, 4: 164.4, 8: 269.6}
+[T_E1] epoch 105: loss 1.54938, tune MAE 178.2 m {2: 105.7, 4: 161.9, 8: 266.9}
+[T_E1] epoch 106: loss 1.61733, tune MAE 179.9 m {2: 106.5, 4: 161.6, 8: 271.8}
+[T_E1] epoch 107: loss 1.53034, tune MAE 177.8 m {2: 104.4, 4: 161.1, 8: 268.0}
+[T_E1] epoch 108: loss 1.58461, tune MAE 176.9 m {2: 103.7, 4: 159.5, 8: 267.7}
+[T_E1] epoch 109: loss 1.58367, tune MAE 175.8 m {2: 102.6, 4: 159.0, 8: 265.7} *
+[T_E1] epoch 110: loss 1.58853, tune MAE 177.4 m {2: 105.4, 4: 160.4, 8: 266.4}
+[T_E1] epoch 111: loss 1.58973, tune MAE 175.4 m {2: 102.4, 4: 158.6, 8: 265.1} *
+[T_E1] epoch 112: loss 1.55376, tune MAE 176.5 m {2: 104.2, 4: 160.3, 8: 265.1}
+[T_E1] epoch 113: loss 1.53596, tune MAE 177.1 m {2: 103.5, 4: 160.0, 8: 267.9}
+[T_E1] epoch 114: loss 1.59411, tune MAE 177.3 m {2: 104.7, 4: 160.3, 8: 266.9}
+[T_E1] epoch 115: loss 1.55309, tune MAE 176.8 m {2: 104.2, 4: 159.8, 8: 266.5}
+[T_E1] epoch 116: loss 1.52403, tune MAE 177.1 m {2: 103.8, 4: 160.3, 8: 267.3}
+[T_E1] epoch 117: loss 1.55126, tune MAE 176.0 m {2: 102.6, 4: 158.8, 8: 266.7}
+[T_E1] epoch 118: loss 1.53825, tune MAE 176.1 m {2: 103.0, 4: 160.0, 8: 265.4}
+[T_E1] epoch 119: loss 1.57507, tune MAE 178.9 m {2: 106.0, 4: 161.6, 8: 269.2}
+[T_E1] epoch 120: loss 1.53198, tune MAE 177.3 m {2: 103.9, 4: 160.4, 8: 267.4}
+[T_E1] epoch 121: loss 1.57414, tune MAE 175.9 m {2: 102.5, 4: 159.2, 8: 266.1}
+[T_E1] epoch 122: loss 1.50631, tune MAE 177.6 m {2: 105.0, 4: 161.1, 8: 266.7}
+[T_E1] epoch 123: loss 1.55656, tune MAE 176.4 m {2: 103.5, 4: 160.3, 8: 265.5}
+[T_E1] epoch 124: loss 1.54552, tune MAE 178.0 m {2: 105.2, 4: 161.3, 8: 267.4}
+[T_E1] epoch 125: loss 1.55935, tune MAE 175.9 m {2: 102.6, 4: 159.2, 8: 265.9}
+[T_E1] epoch 126: loss 1.54445, tune MAE 176.3 m {2: 103.6, 4: 159.6, 8: 265.8}
+[T_E1] epoch 127: loss 1.55561, tune MAE 176.1 m {2: 103.5, 4: 159.9, 8: 265.0}
+[T_E1] epoch 128: loss 1.55544, tune MAE 175.8 m {2: 102.8, 4: 159.8, 8: 264.7}
+[T_E1] epoch 129: loss 1.47280, tune MAE 176.8 m {2: 103.5, 4: 160.1, 8: 266.7}
+[T_E1] epoch 130: loss 1.55319, tune MAE 175.5 m {2: 102.8, 4: 159.4, 8: 264.5}
+[T_E1] epoch 131: loss 1.53232, tune MAE 175.0 m {2: 102.3, 4: 158.8, 8: 264.0} *
+[T_E1] epoch 132: loss 1.52595, tune MAE 176.4 m {2: 103.2, 4: 159.9, 8: 266.1}
+[T_E1] epoch 133: loss 1.49402, tune MAE 175.9 m {2: 102.5, 4: 159.2, 8: 265.9}
+[T_E1] epoch 134: loss 1.55330, tune MAE 175.5 m {2: 102.2, 4: 159.2, 8: 265.1}
+[T_E1] epoch 135: loss 1.51399, tune MAE 176.0 m {2: 103.1, 4: 159.9, 8: 265.0}
+[T_E1] epoch 136: loss 1.51218, tune MAE 175.0 m {2: 101.8, 4: 158.8, 8: 264.4} *
+[T_E1] epoch 137: loss 1.48536, tune MAE 175.3 m {2: 102.4, 4: 159.0, 8: 264.4}
+[T_E1] epoch 138: loss 1.54232, tune MAE 175.4 m {2: 102.0, 4: 158.9, 8: 265.4}
+[T_E1] epoch 139: loss 1.54192, tune MAE 175.8 m {2: 102.2, 4: 159.4, 8: 265.8}
+[T_E1] epoch 140: loss 1.52068, tune MAE 175.3 m {2: 102.0, 4: 159.0, 8: 264.9}
+[T_E1] epoch 141: loss 1.52813, tune MAE 175.4 m {2: 102.1, 4: 159.0, 8: 265.1}
+[T_E1] epoch 142: loss 1.44966, tune MAE 175.1 m {2: 102.0, 4: 158.8, 8: 264.5}
+[T_E1] epoch 143: loss 1.54352, tune MAE 175.0 m {2: 101.8, 4: 158.9, 8: 264.4}
+[T_E1] epoch 144: loss 1.50691, tune MAE 175.0 m {2: 101.8, 4: 158.8, 8: 264.2} *
+[T_E1] epoch 145: loss 1.46650, tune MAE 175.1 m {2: 101.8, 4: 158.8, 8: 264.6}
+[T_E1] epoch 146: loss 1.49217, tune MAE 175.1 m {2: 101.8, 4: 158.8, 8: 264.7}
+[T_E1] epoch 147: loss 1.42113, tune MAE 175.1 m {2: 101.8, 4: 158.8, 8: 264.7}
+[T_E1] epoch 148: loss 1.48199, tune MAE 175.0 m {2: 101.7, 4: 158.8, 8: 264.5}
+[T_E1] epoch 149: loss 1.49913, tune MAE 175.0 m {2: 101.7, 4: 158.8, 8: 264.5}
+[T_E1] epoch 150: loss 1.51907, tune MAE 175.0 m {2: 101.7, 4: 158.8, 8: 264.5}
+[T_E1] best tune MAE 175.0 m -> D:\NSYSU\時空資料庫\Final\project\runs\T_E1\best.pt
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[T_KE1] 11,567 training trips; epoch 0 (before training): tune MAE 206.3 m {2: 122.8, 4: 181.6, 8: 314.4}
+[T_KE1] epoch 1: loss 1.84499, tune MAE 249.7 m {2: 198.2, 4: 232.8, 8: 318.2}
+[T_KE1] epoch 2: loss 2.03050, tune MAE 212.9 m {2: 152.7, 4: 194.9, 8: 291.1}
+[T_KE1] epoch 3: loss 1.90365, tune MAE 204.8 m {2: 139.6, 4: 188.5, 8: 286.3} *
+[T_KE1] epoch 4: loss 1.96368, tune MAE 203.3 m {2: 136.9, 4: 186.2, 8: 286.9} *
+[T_KE1] epoch 5: loss 2.02445, tune MAE 186.2 m {2: 118.0, 4: 168.0, 8: 272.5} *
+[T_KE1] epoch 6: loss 1.85679, tune MAE 217.1 m {2: 153.4, 4: 199.6, 8: 298.3}
+[T_KE1] epoch 7: loss 1.92802, tune MAE 235.7 m {2: 185.1, 4: 219.2, 8: 302.8}
+[T_KE1] epoch 8: loss 1.90113, tune MAE 239.6 m {2: 186.1, 4: 220.9, 8: 311.9}
+[T_KE1] epoch 9: loss 1.91363, tune MAE 193.4 m {2: 128.3, 4: 176.3, 8: 275.7}
+[T_KE1] epoch 10: loss 1.85138, tune MAE 211.4 m {2: 146.3, 4: 194.3, 8: 293.6}
+[T_KE1] epoch 11: loss 1.74925, tune MAE 200.6 m {2: 138.7, 4: 184.3, 8: 278.8}
+[T_KE1] epoch 12: loss 1.91250, tune MAE 223.7 m {2: 162.8, 4: 205.9, 8: 302.4}
+[T_KE1] epoch 13: loss 1.89806, tune MAE 202.5 m {2: 136.7, 4: 184.2, 8: 286.5}
+[T_KE1] epoch 14: loss 1.77561, tune MAE 229.7 m {2: 174.2, 4: 214.1, 8: 300.8}
+[T_KE1] epoch 15: loss 1.89254, tune MAE 188.8 m {2: 122.1, 4: 172.7, 8: 271.5}
+[T_KE1] epoch 16: loss 1.81926, tune MAE 189.7 m {2: 124.4, 4: 172.8, 8: 271.8}
+[T_KE1] epoch 17: loss 1.77243, tune MAE 191.0 m {2: 127.5, 4: 173.0, 8: 272.4}
+[T_KE1] epoch 18: loss 1.83484, tune MAE 190.9 m {2: 123.3, 4: 173.7, 8: 275.8}
+[T_KE1] epoch 19: loss 1.80145, tune MAE 179.1 m {2: 110.2, 4: 162.9, 8: 264.0} *
+[T_KE1] epoch 20: loss 1.81627, tune MAE 225.9 m {2: 169.1, 4: 209.2, 8: 299.3}
+[T_KE1] epoch 21: loss 1.93519, tune MAE 203.4 m {2: 139.5, 4: 187.9, 8: 282.9}
+[T_KE1] epoch 22: loss 1.77006, tune MAE 179.2 m {2: 109.7, 4: 163.6, 8: 264.5}
+[T_KE1] epoch 23: loss 1.83802, tune MAE 201.5 m {2: 138.7, 4: 187.0, 8: 278.6}
+[T_KE1] epoch 24: loss 1.85903, tune MAE 182.0 m {2: 112.3, 4: 166.3, 8: 267.4}
+[T_KE1] epoch 25: loss 1.82234, tune MAE 193.5 m {2: 129.1, 4: 177.0, 8: 274.4}
+[T_KE1] epoch 26: loss 1.82459, tune MAE 208.2 m {2: 144.4, 4: 191.7, 8: 288.6}
+[T_KE1] epoch 27: loss 1.78110, tune MAE 229.3 m {2: 169.9, 4: 211.5, 8: 306.4}
+[T_KE1] epoch 28: loss 1.80068, tune MAE 223.1 m {2: 166.9, 4: 205.3, 8: 297.0}
+[T_KE1] epoch 29: loss 1.88579, tune MAE 211.4 m {2: 150.8, 4: 195.1, 8: 288.4}
+[T_KE1] epoch 30: loss 1.73714, tune MAE 191.1 m {2: 125.6, 4: 174.5, 8: 273.0}
+[T_KE1] epoch 31: loss 1.90310, tune MAE 190.4 m {2: 121.5, 4: 173.7, 8: 276.1}
+[T_KE1] epoch 32: loss 1.75996, tune MAE 193.7 m {2: 128.3, 4: 177.9, 8: 274.8}
+[T_KE1] epoch 33: loss 1.75030, tune MAE 181.0 m {2: 109.3, 4: 162.7, 8: 270.9}
+[T_KE1] epoch 34: loss 1.68082, tune MAE 177.9 m {2: 108.3, 4: 161.5, 8: 263.8} *
+[T_KE1] epoch 35: loss 1.70723, tune MAE 185.7 m {2: 117.1, 4: 169.6, 8: 270.5}
+[T_KE1] epoch 36: loss 1.69742, tune MAE 240.8 m {2: 186.4, 4: 224.8, 8: 311.2}
+[T_KE1] epoch 37: loss 1.77712, tune MAE 192.7 m {2: 127.0, 4: 176.7, 8: 274.6}
+[T_KE1] epoch 38: loss 1.80055, tune MAE 234.6 m {2: 179.7, 4: 218.2, 8: 305.8}
+[T_KE1] epoch 39: loss 1.78582, tune MAE 180.4 m {2: 112.6, 4: 165.0, 8: 263.7}
+[T_KE1] epoch 40: loss 1.80436, tune MAE 188.2 m {2: 119.2, 4: 172.0, 8: 273.3}
+[T_KE1] epoch 41: loss 1.78986, tune MAE 201.2 m {2: 141.1, 4: 184.1, 8: 278.4}
+[T_KE1] epoch 42: loss 1.65457, tune MAE 190.5 m {2: 127.0, 4: 173.6, 8: 270.8}
+[T_KE1] epoch 43: loss 1.74470, tune MAE 194.4 m {2: 128.8, 4: 178.6, 8: 275.9}
+[T_KE1] epoch 44: loss 1.71221, tune MAE 191.3 m {2: 125.9, 4: 173.4, 8: 274.5}
+[T_KE1] epoch 45: loss 1.74832, tune MAE 195.9 m {2: 130.0, 4: 179.3, 8: 278.4}
+[T_KE1] epoch 46: loss 1.72831, tune MAE 200.8 m {2: 134.5, 4: 184.7, 8: 283.3}
+[T_KE1] epoch 47: loss 1.72660, tune MAE 196.6 m {2: 131.4, 4: 179.6, 8: 278.8}
+[T_KE1] epoch 48: loss 1.69006, tune MAE 184.2 m {2: 116.2, 4: 168.4, 8: 268.2}
+[T_KE1] epoch 49: loss 1.69452, tune MAE 179.6 m {2: 108.5, 4: 163.9, 8: 266.5}
+[T_KE1] epoch 50: loss 1.65735, tune MAE 182.9 m {2: 114.7, 4: 166.9, 8: 267.1}
+[T_KE1] epoch 51: loss 1.63242, tune MAE 181.7 m {2: 111.9, 4: 165.2, 8: 268.0}
+[T_KE1] epoch 52: loss 1.63447, tune MAE 185.3 m {2: 113.0, 4: 167.0, 8: 275.9}
+[T_KE1] epoch 53: loss 1.70563, tune MAE 207.6 m {2: 146.1, 4: 191.8, 8: 284.9}
+[T_KE1] epoch 54: loss 1.63914, tune MAE 200.0 m {2: 136.9, 4: 182.3, 8: 280.9}
+[T_KE1] epoch 55: loss 1.65962, tune MAE 182.5 m {2: 114.9, 4: 167.2, 8: 265.4}
+[T_KE1] epoch 56: loss 1.65705, tune MAE 181.4 m {2: 111.9, 4: 165.8, 8: 266.7}
+[T_KE1] epoch 57: loss 1.67897, tune MAE 187.6 m {2: 119.5, 4: 169.5, 8: 273.7}
+[T_KE1] epoch 58: loss 1.66363, tune MAE 203.0 m {2: 136.8, 4: 187.1, 8: 285.1}
+[T_KE1] epoch 59: loss 1.58288, tune MAE 197.5 m {2: 129.7, 4: 180.8, 8: 282.0}
+[T_KE1] epoch 60: loss 1.58447, tune MAE 182.9 m {2: 111.3, 4: 166.8, 8: 270.5}
+[T_KE1] epoch 61: loss 1.58250, tune MAE 193.5 m {2: 130.2, 4: 174.9, 8: 275.6}
+[T_KE1] epoch 62: loss 1.57636, tune MAE 190.3 m {2: 121.4, 4: 173.1, 8: 276.5}
+[T_KE1] epoch 63: loss 1.54540, tune MAE 178.1 m {2: 106.3, 4: 161.1, 8: 266.9}
+[T_KE1] epoch 64: loss 1.59896, tune MAE 183.0 m {2: 111.9, 4: 165.8, 8: 271.3}
+[T_KE1] epoch 65: loss 1.54373, tune MAE 181.3 m {2: 111.7, 4: 163.8, 8: 268.3}
+[T_KE1] epoch 66: loss 1.60740, tune MAE 191.0 m {2: 123.2, 4: 173.2, 8: 276.5}
+[T_KE1] epoch 67: loss 1.57797, tune MAE 191.4 m {2: 125.5, 4: 173.8, 8: 275.0}
+[T_KE1] epoch 68: loss 1.60916, tune MAE 186.8 m {2: 117.6, 4: 169.6, 8: 273.3}
+[T_KE1] epoch 69: loss 1.57236, tune MAE 193.3 m {2: 125.6, 4: 176.8, 8: 277.4}
+[T_KE1] epoch 70: loss 1.52522, tune MAE 178.1 m {2: 106.5, 4: 161.2, 8: 266.5}
+[T_KE1] epoch 71: loss 1.59042, tune MAE 183.8 m {2: 113.1, 4: 165.9, 8: 272.4}
+[T_KE1] epoch 72: loss 1.61007, tune MAE 183.1 m {2: 112.9, 4: 166.1, 8: 270.2}
+[T_KE1] epoch 73: loss 1.58735, tune MAE 181.9 m {2: 113.8, 4: 164.5, 8: 267.2}
+[T_KE1] epoch 74: loss 1.52480, tune MAE 189.6 m {2: 119.4, 4: 171.5, 8: 278.0}
+[T_KE1] epoch 75: loss 1.58624, tune MAE 183.7 m {2: 113.1, 4: 166.6, 8: 271.4}
+[T_KE1] epoch 76: loss 1.50856, tune MAE 191.1 m {2: 121.3, 4: 173.1, 8: 279.0}
+[T_KE1] epoch 77: loss 1.51469, tune MAE 182.9 m {2: 111.9, 4: 165.2, 8: 271.5}
+[T_KE1] epoch 78: loss 1.54836, tune MAE 184.4 m {2: 115.1, 4: 167.6, 8: 270.6}
+[T_KE1] epoch 79: loss 1.50970, tune MAE 181.6 m {2: 111.1, 4: 164.8, 8: 268.8}
+[T_KE1] epoch 80: loss 1.58464, tune MAE 186.3 m {2: 119.0, 4: 169.0, 8: 271.0}
+[T_KE1] epoch 81: loss 1.52460, tune MAE 179.6 m {2: 108.2, 4: 162.2, 8: 268.3}
+[T_KE1] epoch 82: loss 1.52709, tune MAE 189.5 m {2: 124.1, 4: 171.3, 8: 273.2}
+[T_KE1] epoch 83: loss 1.50606, tune MAE 182.0 m {2: 112.2, 4: 164.5, 8: 269.3}
+[T_KE1] epoch 84: loss 1.52678, tune MAE 186.4 m {2: 114.6, 4: 167.7, 8: 277.0}
+[T_KE1] epoch 85: loss 1.46695, tune MAE 182.0 m {2: 112.8, 4: 165.3, 8: 267.9}
+[T_KE1] epoch 86: loss 1.47857, tune MAE 179.1 m {2: 106.3, 4: 161.2, 8: 269.8}
+[T_KE1] epoch 87: loss 1.48790, tune MAE 179.1 m {2: 107.3, 4: 161.3, 8: 268.7}
+[T_KE1] epoch 88: loss 1.53668, tune MAE 179.1 m {2: 106.8, 4: 162.7, 8: 267.8}
+[T_KE1] epoch 89: loss 1.50348, tune MAE 179.6 m {2: 107.2, 4: 162.5, 8: 269.1}
+[T_KE1] epoch 90: loss 1.49068, tune MAE 180.2 m {2: 108.5, 4: 162.6, 8: 269.4}
+[T_KE1] epoch 91: loss 1.47747, tune MAE 178.5 m {2: 105.5, 4: 161.0, 8: 268.9}
+[T_KE1] epoch 92: loss 1.46753, tune MAE 183.7 m {2: 112.1, 4: 164.7, 8: 274.2}
+[T_KE1] epoch 93: loss 1.44736, tune MAE 180.7 m {2: 109.9, 4: 163.2, 8: 268.9}
+[T_KE1] epoch 94: loss 1.44941, tune MAE 181.7 m {2: 108.8, 4: 163.4, 8: 272.8}
+[T_KE1] epoch 95: loss 1.44701, tune MAE 183.4 m {2: 110.6, 4: 164.8, 8: 275.0}
+[T_KE1] epoch 96: loss 1.50167, tune MAE 182.1 m {2: 110.3, 4: 164.3, 8: 271.8}
+[T_KE1] epoch 97: loss 1.42731, tune MAE 180.5 m {2: 108.0, 4: 162.8, 8: 270.8}
+[T_KE1] epoch 98: loss 1.43889, tune MAE 179.7 m {2: 106.6, 4: 161.1, 8: 271.5}
+[T_KE1] epoch 99: loss 1.47400, tune MAE 182.4 m {2: 109.9, 4: 163.6, 8: 273.8}
+[T_KE1] epoch 100: loss 1.45146, tune MAE 183.0 m {2: 110.6, 4: 164.1, 8: 274.3}
+[T_KE1] epoch 101: loss 1.45596, tune MAE 182.4 m {2: 109.5, 4: 164.2, 8: 273.5}
+[T_KE1] epoch 102: loss 1.44344, tune MAE 182.9 m {2: 109.8, 4: 164.7, 8: 274.1}
+[T_KE1] epoch 103: loss 1.40590, tune MAE 183.9 m {2: 111.2, 4: 165.9, 8: 274.5}
+[T_KE1] epoch 104: loss 1.45629, tune MAE 180.8 m {2: 107.7, 4: 163.6, 8: 271.1}
+[T_KE1] epoch 105: loss 1.41154, tune MAE 180.2 m {2: 107.0, 4: 162.9, 8: 270.8}
+[T_KE1] epoch 106: loss 1.46539, tune MAE 182.2 m {2: 108.7, 4: 164.7, 8: 273.2}
+[T_KE1] epoch 107: loss 1.39947, tune MAE 182.8 m {2: 111.5, 4: 164.7, 8: 272.1}
+[T_KE1] epoch 108: loss 1.43912, tune MAE 180.7 m {2: 108.2, 4: 163.4, 8: 270.4}
+[T_KE1] epoch 109: loss 1.43793, tune MAE 182.1 m {2: 109.3, 4: 163.9, 8: 273.2}
+[T_KE1] epoch 110: loss 1.43266, tune MAE 180.5 m {2: 107.1, 4: 163.2, 8: 271.3}
+[T_KE1] epoch 111: loss 1.43365, tune MAE 180.0 m {2: 106.4, 4: 162.0, 8: 271.7}
+[T_KE1] epoch 112: loss 1.40585, tune MAE 179.4 m {2: 106.8, 4: 162.0, 8: 269.3}
+[T_KE1] epoch 113: loss 1.39215, tune MAE 181.3 m {2: 107.8, 4: 163.4, 8: 272.7}
+[T_KE1] epoch 114: loss 1.43697, tune MAE 181.9 m {2: 108.1, 4: 164.1, 8: 273.5}
+[T_KE1] epoch 115: loss 1.40345, tune MAE 183.0 m {2: 110.1, 4: 164.9, 8: 274.1}
+[T_KE1] epoch 116: loss 1.38381, tune MAE 180.4 m {2: 106.4, 4: 162.7, 8: 272.0}
+[T_KE1] epoch 117: loss 1.40147, tune MAE 180.1 m {2: 107.0, 4: 162.8, 8: 270.6}
+[T_KE1] epoch 118: loss 1.39301, tune MAE 181.6 m {2: 107.9, 4: 164.4, 8: 272.5}
+[T_KE1] epoch 119: loss 1.41608, tune MAE 181.4 m {2: 107.4, 4: 163.6, 8: 273.3}
+[T_KE1] epoch 120: loss 1.38225, tune MAE 180.4 m {2: 106.3, 4: 162.6, 8: 272.4}
+[T_KE1] epoch 121: loss 1.41063, tune MAE 180.4 m {2: 107.1, 4: 163.1, 8: 270.9}
+[T_KE1] epoch 122: loss 1.36202, tune MAE 180.7 m {2: 106.4, 4: 162.8, 8: 273.0}
+[T_KE1] epoch 123: loss 1.40101, tune MAE 180.1 m {2: 106.1, 4: 162.6, 8: 271.5}
+[T_KE1] epoch 124: loss 1.39144, tune MAE 180.3 m {2: 106.8, 4: 162.7, 8: 271.5}
+[T_KE1] epoch 125: loss 1.39621, tune MAE 180.4 m {2: 106.4, 4: 163.0, 8: 271.8}
+[T_KE1] epoch 126: loss 1.38407, tune MAE 178.9 m {2: 105.0, 4: 161.2, 8: 270.5}
+[T_KE1] epoch 127: loss 1.39334, tune MAE 181.3 m {2: 107.7, 4: 163.8, 8: 272.4}
+[T_KE1] epoch 128: loss 1.39595, tune MAE 181.5 m {2: 107.4, 4: 164.4, 8: 272.5}
+[T_KE1] epoch 129: loss 1.33007, tune MAE 180.4 m {2: 106.1, 4: 162.9, 8: 272.3}
+[T_KE1] epoch 130: loss 1.39284, tune MAE 180.3 m {2: 106.1, 4: 163.3, 8: 271.6}
+[T_KE1] epoch 131: loss 1.37620, tune MAE 179.9 m {2: 105.9, 4: 162.5, 8: 271.3}
+[T_KE1] epoch 132: loss 1.36686, tune MAE 180.1 m {2: 106.0, 4: 163.0, 8: 271.2}
+[T_KE1] epoch 133: loss 1.34445, tune MAE 180.3 m {2: 106.1, 4: 163.0, 8: 271.9}
+[T_KE1] epoch 134: loss 1.38866, tune MAE 180.0 m {2: 105.8, 4: 162.7, 8: 271.4}
+[T_KE1] epoch 135: loss 1.35658, tune MAE 180.1 m {2: 106.0, 4: 162.9, 8: 271.3}
+[T_KE1] epoch 136: loss 1.35657, tune MAE 180.1 m {2: 105.7, 4: 162.8, 8: 271.7}
+[T_KE1] epoch 137: loss 1.33852, tune MAE 179.7 m {2: 105.6, 4: 162.4, 8: 271.1}
+[T_KE1] epoch 138: loss 1.37835, tune MAE 179.9 m {2: 105.8, 4: 162.7, 8: 271.2}
+[T_KE1] epoch 139: loss 1.37591, tune MAE 179.9 m {2: 105.6, 4: 162.7, 8: 271.3}
+[T_KE1] epoch 140: loss 1.35959, tune MAE 179.8 m {2: 105.6, 4: 162.6, 8: 271.2}
+[T_KE1] epoch 141: loss 1.36594, tune MAE 179.9 m {2: 105.5, 4: 162.8, 8: 271.4}
+[T_KE1] epoch 142: loss 1.30930, tune MAE 179.5 m {2: 105.4, 4: 162.4, 8: 270.8}
+[T_KE1] epoch 143: loss 1.37530, tune MAE 179.8 m {2: 105.5, 4: 162.8, 8: 271.2}
+[T_KE1] epoch 144: loss 1.34918, tune MAE 179.8 m {2: 105.6, 4: 162.8, 8: 271.0}
+[T_KE1] epoch 145: loss 1.32171, tune MAE 180.0 m {2: 105.6, 4: 162.9, 8: 271.4}
+[T_KE1] epoch 146: loss 1.33784, tune MAE 179.8 m {2: 105.5, 4: 162.7, 8: 271.1}
+[T_KE1] epoch 147: loss 1.28754, tune MAE 179.8 m {2: 105.5, 4: 162.7, 8: 271.2}
+[T_KE1] epoch 148: loss 1.33147, tune MAE 179.7 m {2: 105.4, 4: 162.7, 8: 271.1}
+[T_KE1] epoch 149: loss 1.34565, tune MAE 179.8 m {2: 105.4, 4: 162.7, 8: 271.2}
+[T_KE1] epoch 150: loss 1.35746, tune MAE 179.8 m {2: 105.4, 4: 162.7, 8: 271.2}
+[T_KE1] best tune MAE 177.9 m -> D:\NSYSU\時空資料庫\Final\project\runs\T_KE1\best.pt
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[T_E3] 11,567 training trips; epoch 0 (before training): tune MAE 5371.7 m {2: 5422.5, 4: 5359.8, 8: 5332.8}
+[T_E3] epoch 1: loss 36.12436, tune MAE 4030.7 m {2: 3512.0, 4: 4104.0, 8: 4475.9} *
+[T_E3] epoch 2: loss 20.21887, tune MAE 1656.3 m {2: 1606.6, 4: 1647.3, 8: 1714.9} *
+[T_E3] epoch 3: loss 11.02892, tune MAE 707.3 m {2: 704.6, 4: 687.1, 8: 730.1} *
+[T_E3] epoch 4: loss 8.28051, tune MAE 913.4 m {2: 904.7, 4: 890.7, 8: 944.8}
+[T_E3] epoch 5: loss 6.05392, tune MAE 790.8 m {2: 709.2, 4: 773.2, 8: 890.0}
+[T_E3] epoch 6: loss 6.10764, tune MAE 445.2 m {2: 403.2, 4: 425.1, 8: 507.3} *
+[T_E3] epoch 7: loss 5.57291, tune MAE 488.6 m {2: 474.9, 4: 464.4, 8: 526.6}
+[T_E3] epoch 8: loss 4.66331, tune MAE 526.7 m {2: 484.9, 4: 509.1, 8: 586.0}
+[T_E3] epoch 9: loss 4.29613, tune MAE 459.5 m {2: 459.3, 4: 434.1, 8: 485.0}
+[T_E3] epoch 10: loss 4.05507, tune MAE 429.9 m {2: 351.9, 4: 417.8, 8: 520.1} *
+[T_E3] epoch 11: loss 3.87141, tune MAE 311.3 m {2: 261.1, 4: 299.1, 8: 373.8} *
+[T_E3] epoch 12: loss 3.42136, tune MAE 318.8 m {2: 283.4, 4: 294.0, 8: 379.1}
+[T_E3] epoch 13: loss 3.55314, tune MAE 341.2 m {2: 304.5, 4: 325.5, 8: 393.7}
+[T_E3] epoch 14: loss 3.39500, tune MAE 271.5 m {2: 213.3, 4: 253.1, 8: 348.1} *
+[T_E3] epoch 15: loss 2.99302, tune MAE 254.0 m {2: 192.2, 4: 237.1, 8: 332.7} *
+[T_E3] epoch 16: loss 2.70566, tune MAE 263.5 m {2: 206.3, 4: 244.0, 8: 340.1}
+[T_E3] epoch 17: loss 3.02516, tune MAE 329.6 m {2: 299.6, 4: 303.3, 8: 385.7}
+[T_E3] epoch 18: loss 2.88148, tune MAE 351.8 m {2: 292.8, 4: 333.6, 8: 429.0}
+[T_E3] epoch 19: loss 2.65308, tune MAE 269.8 m {2: 202.8, 4: 251.5, 8: 355.2}
+[T_E3] epoch 20: loss 2.44247, tune MAE 225.5 m {2: 168.2, 4: 205.1, 8: 303.2} *
+[T_E3] epoch 21: loss 2.67796, tune MAE 341.9 m {2: 296.3, 4: 330.7, 8: 398.6}
+[T_E3] epoch 22: loss 2.70265, tune MAE 316.3 m {2: 297.1, 4: 296.4, 8: 355.3}
+[T_E3] epoch 23: loss 2.75557, tune MAE 300.2 m {2: 255.1, 4: 281.1, 8: 364.4}
+[T_E3] epoch 24: loss 2.48551, tune MAE 239.4 m {2: 165.0, 4: 223.1, 8: 330.0}
+[T_E3] epoch 25: loss 2.54759, tune MAE 259.9 m {2: 201.0, 4: 240.8, 8: 337.8}
+[T_E3] epoch 26: loss 2.44658, tune MAE 268.2 m {2: 219.7, 4: 252.3, 8: 332.5}
+[T_E3] epoch 27: loss 2.31031, tune MAE 276.6 m {2: 222.8, 4: 257.9, 8: 349.2}
+[T_E3] epoch 28: loss 2.71838, tune MAE 271.5 m {2: 204.9, 4: 251.4, 8: 358.2}
+[T_E3] epoch 29: loss 2.45783, tune MAE 250.7 m {2: 192.4, 4: 232.1, 8: 327.5}
+[T_E3] epoch 30: loss 2.32690, tune MAE 320.2 m {2: 290.6, 4: 303.3, 8: 366.8}
+[T_E3] epoch 31: loss 2.37704, tune MAE 223.7 m {2: 166.2, 4: 204.8, 8: 300.2} *
+[T_E3] epoch 32: loss 2.29935, tune MAE 243.2 m {2: 185.7, 4: 226.9, 8: 316.8}
+[T_E3] epoch 33: loss 2.31059, tune MAE 213.8 m {2: 144.8, 4: 192.0, 8: 304.7} *
+[T_E3] epoch 34: loss 1.93031, tune MAE 233.4 m {2: 164.5, 4: 221.1, 8: 314.7}
+[T_E3] epoch 35: loss 2.27102, tune MAE 259.1 m {2: 196.9, 4: 247.4, 8: 332.9}
+[T_E3] epoch 36: loss 2.32333, tune MAE 226.7 m {2: 169.1, 4: 206.3, 8: 304.8}
+[T_E3] epoch 37: loss 2.09115, tune MAE 191.2 m {2: 115.4, 4: 173.2, 8: 285.1} *
+[T_E3] epoch 38: loss 2.17374, tune MAE 202.0 m {2: 128.9, 4: 188.0, 8: 289.1}
+[T_E3] epoch 39: loss 2.01085, tune MAE 197.1 m {2: 125.9, 4: 179.9, 8: 285.3}
+[T_E3] epoch 40: loss 2.04956, tune MAE 221.1 m {2: 156.4, 4: 204.4, 8: 302.5}
+[T_E3] epoch 41: loss 2.22369, tune MAE 227.9 m {2: 164.2, 4: 212.6, 8: 306.9}
+[T_E3] epoch 42: loss 1.91804, tune MAE 205.3 m {2: 143.1, 4: 184.6, 8: 288.2}
+[T_E3] epoch 43: loss 2.18130, tune MAE 238.5 m {2: 171.3, 4: 219.6, 8: 324.5}
+[T_E3] epoch 44: loss 2.20366, tune MAE 198.7 m {2: 133.2, 4: 178.6, 8: 284.3}
+[T_E3] epoch 45: loss 2.11640, tune MAE 199.3 m {2: 127.6, 4: 182.4, 8: 287.8}
+[T_E3] epoch 46: loss 2.08824, tune MAE 208.0 m {2: 147.8, 4: 187.5, 8: 288.6}
+[T_E3] epoch 47: loss 1.97672, tune MAE 197.2 m {2: 129.0, 4: 178.5, 8: 284.0}
+[T_E3] epoch 48: loss 2.01443, tune MAE 206.9 m {2: 132.9, 4: 188.9, 8: 298.7}
+[T_E3] epoch 49: loss 1.94296, tune MAE 190.7 m {2: 119.4, 4: 173.1, 8: 279.6} *
+[T_E3] epoch 50: loss 2.05997, tune MAE 203.7 m {2: 132.7, 4: 186.0, 8: 292.3}
+[T_E3] epoch 51: loss 1.90843, tune MAE 218.7 m {2: 150.3, 4: 201.2, 8: 304.7}
+[T_E3] epoch 52: loss 1.85560, tune MAE 188.8 m {2: 116.4, 4: 171.7, 8: 278.4} *
+[T_E3] epoch 53: loss 2.00192, tune MAE 267.9 m {2: 240.1, 4: 248.2, 8: 315.4}
+[T_E3] epoch 54: loss 1.83888, tune MAE 213.7 m {2: 152.1, 4: 194.4, 8: 294.5}
+[T_E3] epoch 55: loss 1.86728, tune MAE 190.0 m {2: 117.7, 4: 173.2, 8: 279.2}
+[T_E3] epoch 56: loss 1.89281, tune MAE 205.6 m {2: 143.1, 4: 190.0, 8: 283.8}
+[T_E3] epoch 57: loss 1.93088, tune MAE 211.6 m {2: 150.6, 4: 195.5, 8: 288.6}
+[T_E3] epoch 58: loss 2.03136, tune MAE 196.9 m {2: 129.2, 4: 178.6, 8: 282.8}
+[T_E3] epoch 59: loss 1.72549, tune MAE 189.8 m {2: 117.7, 4: 172.4, 8: 279.4}
+[T_E3] epoch 60: loss 1.80240, tune MAE 205.3 m {2: 140.1, 4: 186.4, 8: 289.4}
+[T_E3] epoch 61: loss 1.77182, tune MAE 188.5 m {2: 122.6, 4: 169.9, 8: 273.0} *
+[T_E3] epoch 62: loss 1.81071, tune MAE 206.8 m {2: 139.9, 4: 189.2, 8: 291.2}
+[T_E3] epoch 63: loss 1.64336, tune MAE 185.3 m {2: 113.1, 4: 167.6, 8: 275.1} *
+[T_E3] epoch 64: loss 1.83619, tune MAE 191.8 m {2: 123.5, 4: 173.4, 8: 278.5}
+[T_E3] epoch 65: loss 1.72514, tune MAE 196.1 m {2: 131.0, 4: 178.8, 8: 278.5}
+[T_E3] epoch 66: loss 1.76079, tune MAE 199.6 m {2: 133.3, 4: 180.3, 8: 285.3}
+[T_E3] epoch 67: loss 1.75253, tune MAE 184.8 m {2: 113.1, 4: 166.5, 8: 274.9} *
+[T_E3] epoch 68: loss 1.75388, tune MAE 182.7 m {2: 109.1, 4: 165.8, 8: 273.1} *
+[T_E3] epoch 69: loss 1.74022, tune MAE 187.8 m {2: 118.1, 4: 169.2, 8: 276.0}
+[T_E3] epoch 70: loss 1.66720, tune MAE 189.7 m {2: 119.4, 4: 170.9, 8: 278.9}
+[T_E3] epoch 71: loss 1.76298, tune MAE 186.1 m {2: 113.8, 4: 168.9, 8: 275.6}
+[T_E3] epoch 72: loss 1.77553, tune MAE 190.8 m {2: 121.6, 4: 171.9, 8: 279.0}
+[T_E3] epoch 73: loss 1.70994, tune MAE 191.5 m {2: 124.7, 4: 172.6, 8: 277.1}
+[T_E3] epoch 74: loss 1.63650, tune MAE 192.0 m {2: 117.5, 4: 175.5, 8: 282.9}
+[T_E3] epoch 75: loss 1.72559, tune MAE 182.8 m {2: 109.5, 4: 165.2, 8: 273.6}
+[T_E3] epoch 76: loss 1.62477, tune MAE 183.6 m {2: 114.8, 4: 164.9, 8: 271.0}
+[T_E3] epoch 77: loss 1.66029, tune MAE 189.7 m {2: 121.0, 4: 171.5, 8: 276.6}
+[T_E3] epoch 78: loss 1.70886, tune MAE 180.4 m {2: 106.4, 4: 162.5, 8: 272.3} *
+[T_E3] epoch 79: loss 1.62734, tune MAE 182.5 m {2: 110.3, 4: 164.6, 8: 272.6}
+[T_E3] epoch 80: loss 1.71970, tune MAE 183.5 m {2: 113.4, 4: 165.8, 8: 271.3}
+[T_E3] epoch 81: loss 1.64301, tune MAE 186.1 m {2: 114.2, 4: 167.7, 8: 276.6}
+[T_E3] epoch 82: loss 1.65195, tune MAE 190.6 m {2: 122.2, 4: 171.7, 8: 278.0}
+[T_E3] epoch 83: loss 1.61770, tune MAE 185.0 m {2: 114.5, 4: 166.8, 8: 273.7}
+[T_E3] epoch 84: loss 1.64544, tune MAE 180.0 m {2: 107.9, 4: 163.1, 8: 268.9} *
+[T_E3] epoch 85: loss 1.58531, tune MAE 185.4 m {2: 114.8, 4: 167.8, 8: 273.8}
+[T_E3] epoch 86: loss 1.59473, tune MAE 179.6 m {2: 106.9, 4: 162.8, 8: 269.2} *
+[T_E3] epoch 87: loss 1.61019, tune MAE 189.1 m {2: 116.2, 4: 172.8, 8: 278.5}
+[T_E3] epoch 88: loss 1.67346, tune MAE 179.2 m {2: 108.6, 4: 161.4, 8: 267.5} *
+[T_E3] epoch 89: loss 1.64539, tune MAE 177.5 m {2: 103.3, 4: 160.0, 8: 269.1} *
+[T_E3] epoch 90: loss 1.61639, tune MAE 178.9 m {2: 106.4, 4: 161.4, 8: 268.8}
+[T_E3] epoch 91: loss 1.61948, tune MAE 185.2 m {2: 117.0, 4: 168.5, 8: 270.2}
+[T_E3] epoch 92: loss 1.61295, tune MAE 184.4 m {2: 113.6, 4: 165.8, 8: 273.7}
+[T_E3] epoch 93: loss 1.57580, tune MAE 181.3 m {2: 109.0, 4: 163.7, 8: 271.3}
+[T_E3] epoch 94: loss 1.57308, tune MAE 179.4 m {2: 107.0, 4: 162.0, 8: 269.4}
+[T_E3] epoch 95: loss 1.58482, tune MAE 177.5 m {2: 104.2, 4: 159.4, 8: 268.9}
+[T_E3] epoch 96: loss 1.65108, tune MAE 178.2 m {2: 106.9, 4: 161.1, 8: 266.7}
+[T_E3] epoch 97: loss 1.54990, tune MAE 176.2 m {2: 102.8, 4: 158.6, 8: 267.3} *
+[T_E3] epoch 98: loss 1.58881, tune MAE 177.6 m {2: 104.7, 4: 160.3, 8: 267.8}
+[T_E3] epoch 99: loss 1.63620, tune MAE 179.0 m {2: 106.3, 4: 162.1, 8: 268.7}
+[T_E3] epoch 100: loss 1.60549, tune MAE 180.8 m {2: 111.6, 4: 163.3, 8: 267.6}
+[T_E3] epoch 101: loss 1.58818, tune MAE 177.0 m {2: 103.0, 4: 159.7, 8: 268.5}
+[T_E3] epoch 102: loss 1.60377, tune MAE 176.4 m {2: 102.5, 4: 158.9, 8: 268.0}
+[T_E3] epoch 103: loss 1.54341, tune MAE 180.4 m {2: 106.6, 4: 162.3, 8: 272.3}
+[T_E3] epoch 104: loss 1.61409, tune MAE 177.2 m {2: 102.9, 4: 159.9, 8: 268.8}
+[T_E3] epoch 105: loss 1.56231, tune MAE 176.3 m {2: 102.2, 4: 159.2, 8: 267.5}
+[T_E3] epoch 106: loss 1.63109, tune MAE 178.7 m {2: 106.2, 4: 161.3, 8: 268.4}
+[T_E3] epoch 107: loss 1.54602, tune MAE 178.4 m {2: 105.6, 4: 161.0, 8: 268.4}
+[T_E3] epoch 108: loss 1.59770, tune MAE 176.6 m {2: 102.5, 4: 159.3, 8: 268.0}
+[T_E3] epoch 109: loss 1.60076, tune MAE 178.2 m {2: 104.9, 4: 161.8, 8: 268.0}
+[T_E3] epoch 110: loss 1.60765, tune MAE 176.0 m {2: 103.1, 4: 158.5, 8: 266.6} *
+[T_E3] epoch 111: loss 1.60912, tune MAE 177.8 m {2: 103.3, 4: 160.5, 8: 269.5}
+[T_E3] epoch 112: loss 1.56684, tune MAE 178.2 m {2: 103.9, 4: 160.9, 8: 269.7}
+[T_E3] epoch 113: loss 1.55120, tune MAE 177.3 m {2: 103.2, 4: 160.2, 8: 268.5}
+[T_E3] epoch 114: loss 1.61300, tune MAE 175.9 m {2: 101.4, 4: 159.0, 8: 267.2} *
+[T_E3] epoch 115: loss 1.57719, tune MAE 176.7 m {2: 103.3, 4: 159.3, 8: 267.5}
+[T_E3] epoch 116: loss 1.54082, tune MAE 176.7 m {2: 102.7, 4: 159.5, 8: 267.9}
+[T_E3] epoch 117: loss 1.57381, tune MAE 176.2 m {2: 102.4, 4: 158.9, 8: 267.3}
+[T_E3] epoch 118: loss 1.56266, tune MAE 176.5 m {2: 101.8, 4: 158.7, 8: 268.9}
+[T_E3] epoch 119: loss 1.59360, tune MAE 176.8 m {2: 102.5, 4: 159.2, 8: 268.7}
+[T_E3] epoch 120: loss 1.55041, tune MAE 176.2 m {2: 101.7, 4: 158.6, 8: 268.2}
+[T_E3] epoch 121: loss 1.59424, tune MAE 176.7 m {2: 101.8, 4: 159.3, 8: 269.1}
+[T_E3] epoch 122: loss 1.52632, tune MAE 175.5 m {2: 101.2, 4: 157.8, 8: 267.5} *
+[T_E3] epoch 123: loss 1.58062, tune MAE 176.5 m {2: 102.1, 4: 159.2, 8: 268.2}
+[T_E3] epoch 124: loss 1.57013, tune MAE 175.8 m {2: 101.2, 4: 158.1, 8: 268.1}
+[T_E3] epoch 125: loss 1.58207, tune MAE 175.6 m {2: 100.8, 4: 158.1, 8: 267.7}
+[T_E3] epoch 126: loss 1.56869, tune MAE 175.1 m {2: 100.3, 4: 157.8, 8: 267.3} *
+[T_E3] epoch 127: loss 1.58530, tune MAE 175.2 m {2: 100.7, 4: 158.0, 8: 266.8}
+[T_E3] epoch 128: loss 1.58450, tune MAE 176.2 m {2: 101.8, 4: 158.6, 8: 268.3}
+[T_E3] epoch 129: loss 1.49540, tune MAE 175.5 m {2: 100.3, 4: 158.0, 8: 268.2}
+[T_E3] epoch 130: loss 1.58258, tune MAE 175.1 m {2: 100.5, 4: 157.9, 8: 266.9} *
+[T_E3] epoch 131: loss 1.55987, tune MAE 175.2 m {2: 100.5, 4: 157.9, 8: 267.2}
+[T_E3] epoch 132: loss 1.55487, tune MAE 176.0 m {2: 101.1, 4: 158.4, 8: 268.6}
+[T_E3] epoch 133: loss 1.51953, tune MAE 176.0 m {2: 100.6, 4: 158.2, 8: 269.2}
+[T_E3] epoch 134: loss 1.58584, tune MAE 175.5 m {2: 100.3, 4: 158.0, 8: 268.4}
+[T_E3] epoch 135: loss 1.54366, tune MAE 175.9 m {2: 100.7, 4: 158.3, 8: 268.8}
+[T_E3] epoch 136: loss 1.54140, tune MAE 175.3 m {2: 100.1, 4: 157.7, 8: 268.2}
+[T_E3] epoch 137: loss 1.51250, tune MAE 175.2 m {2: 100.3, 4: 157.6, 8: 267.7}
+[T_E3] epoch 138: loss 1.57268, tune MAE 175.4 m {2: 100.1, 4: 157.6, 8: 268.4}
+[T_E3] epoch 139: loss 1.57405, tune MAE 175.7 m {2: 100.3, 4: 157.8, 8: 269.0}
+[T_E3] epoch 140: loss 1.55133, tune MAE 175.4 m {2: 100.0, 4: 157.9, 8: 268.3}
+[T_E3] epoch 141: loss 1.55807, tune MAE 175.8 m {2: 100.3, 4: 158.0, 8: 269.0}
+[T_E3] epoch 142: loss 1.47639, tune MAE 175.5 m {2: 100.4, 4: 157.9, 8: 268.2}
+[T_E3] epoch 143: loss 1.57606, tune MAE 175.3 m {2: 100.0, 4: 157.8, 8: 268.2}
+[T_E3] epoch 144: loss 1.53820, tune MAE 175.2 m {2: 100.0, 4: 157.7, 8: 267.8}
+[T_E3] epoch 145: loss 1.49495, tune MAE 175.2 m {2: 99.9, 4: 157.7, 8: 267.9}
+[T_E3] epoch 146: loss 1.52256, tune MAE 175.2 m {2: 99.9, 4: 157.6, 8: 267.9}
+[T_E3] epoch 147: loss 1.44701, tune MAE 175.2 m {2: 100.0, 4: 157.7, 8: 268.0}
+[T_E3] epoch 148: loss 1.51115, tune MAE 175.2 m {2: 99.9, 4: 157.6, 8: 267.9}
+[T_E3] epoch 149: loss 1.52927, tune MAE 175.2 m {2: 99.9, 4: 157.6, 8: 267.9}
+[T_E3] epoch 150: loss 1.54947, tune MAE 175.2 m {2: 99.9, 4: 157.6, 8: 267.9}
+[T_E3] best tune MAE 175.1 m -> D:\NSYSU\時空資料庫\Final\project\runs\T_E3\best.pt
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[T500_E1] 500 training trips; epoch 0 (before training): tune MAE 189.9 m {2: 114.0, 4: 174.8, 8: 280.9}
+[T500_E1] epoch 1: loss 1.68830, tune MAE 180.7 m {2: 107.8, 4: 164.2, 8: 270.1} *
+[T500_E1] epoch 2: loss 1.63467, tune MAE 178.9 m {2: 104.3, 4: 163.0, 8: 269.4} *
+[T500_E1] epoch 3: loss 1.61338, tune MAE 180.8 m {2: 107.5, 4: 164.8, 8: 270.1}
+[T500_E1] epoch 4: loss 1.68020, tune MAE 178.2 m {2: 104.0, 4: 161.6, 8: 269.0} *
+[T500_E1] epoch 5: loss 1.61439, tune MAE 186.4 m {2: 116.6, 4: 169.1, 8: 273.5}
+[T500_E1] epoch 6: loss 1.65027, tune MAE 178.7 m {2: 104.0, 4: 162.1, 8: 270.0}
+[T500_E1] epoch 7: loss 1.56562, tune MAE 179.9 m {2: 106.7, 4: 163.2, 8: 269.9}
+[T500_E1] epoch 8: loss 1.64944, tune MAE 178.6 m {2: 105.3, 4: 162.2, 8: 268.2}
+[T500_E1] epoch 9: loss 1.63027, tune MAE 179.6 m {2: 107.4, 4: 162.7, 8: 268.7}
+[T500_E1] epoch 10: loss 1.59008, tune MAE 178.1 m {2: 104.4, 4: 161.3, 8: 268.6} *
+[T500_E1] epoch 11: loss 1.59206, tune MAE 179.5 m {2: 106.1, 4: 162.8, 8: 269.6}
+[T500_E1] epoch 12: loss 1.56383, tune MAE 178.6 m {2: 104.8, 4: 162.1, 8: 268.9}
+[T500_E1] epoch 13: loss 1.54564, tune MAE 178.9 m {2: 106.9, 4: 162.4, 8: 267.4}
+[T500_E1] epoch 14: loss 1.64537, tune MAE 180.5 m {2: 108.1, 4: 164.2, 8: 269.2}
+[T500_E1] epoch 15: loss 1.62341, tune MAE 177.2 m {2: 103.5, 4: 160.5, 8: 267.6} *
+[T500_E1] epoch 16: loss 1.56525, tune MAE 180.5 m {2: 109.0, 4: 163.9, 8: 268.8}
+[T500_E1] epoch 17: loss 1.66438, tune MAE 178.6 m {2: 106.2, 4: 162.0, 8: 267.7}
+[T500_E1] epoch 18: loss 1.55396, tune MAE 178.8 m {2: 105.5, 4: 161.8, 8: 269.1}
+[T500_E1] epoch 19: loss 1.62122, tune MAE 178.1 m {2: 105.4, 4: 161.4, 8: 267.3}
+[T500_E1] epoch 20: loss 1.66026, tune MAE 178.3 m {2: 105.9, 4: 161.4, 8: 267.6}
+[T500_E1] epoch 21: loss 1.56216, tune MAE 178.0 m {2: 104.8, 4: 161.6, 8: 267.6}
+[T500_E1] epoch 22: loss 1.60354, tune MAE 179.7 m {2: 107.8, 4: 163.0, 8: 268.2}
+[T500_E1] epoch 23: loss 1.67529, tune MAE 177.9 m {2: 104.6, 4: 161.1, 8: 268.2}
+[T500_E1] epoch 24: loss 1.57651, tune MAE 177.8 m {2: 104.8, 4: 161.2, 8: 267.4}
+[T500_E1] epoch 25: loss 1.52363, tune MAE 177.8 m {2: 104.9, 4: 161.3, 8: 267.1}
+[T500_E1] epoch 26: loss 1.58057, tune MAE 177.8 m {2: 104.9, 4: 160.7, 8: 267.8}
+[T500_E1] epoch 27: loss 1.62212, tune MAE 177.7 m {2: 105.0, 4: 160.7, 8: 267.5}
+[T500_E1] epoch 28: loss 1.56680, tune MAE 177.6 m {2: 104.7, 4: 160.6, 8: 267.3}
+[T500_E1] epoch 29: loss 1.60296, tune MAE 176.5 m {2: 102.7, 4: 160.1, 8: 266.7} *
+[T500_E1] epoch 30: loss 1.60231, tune MAE 177.9 m {2: 104.1, 4: 161.1, 8: 268.6}
+[T500_E1] epoch 31: loss 1.65614, tune MAE 175.8 m {2: 102.3, 4: 159.2, 8: 265.9} *
+[T500_E1] epoch 32: loss 1.53885, tune MAE 177.0 m {2: 103.7, 4: 160.3, 8: 267.0}
+[T500_E1] epoch 33: loss 1.63767, tune MAE 177.2 m {2: 103.8, 4: 160.3, 8: 267.5}
+[T500_E1] epoch 34: loss 1.54856, tune MAE 176.7 m {2: 103.4, 4: 159.9, 8: 266.8}
+[T500_E1] epoch 35: loss 1.62366, tune MAE 176.2 m {2: 102.1, 4: 159.3, 8: 267.1}
+[T500_E1] epoch 36: loss 1.58592, tune MAE 176.5 m {2: 103.3, 4: 159.7, 8: 266.5}
+[T500_E1] epoch 37: loss 1.63884, tune MAE 177.4 m {2: 104.4, 4: 160.5, 8: 267.2}
+[T500_E1] epoch 38: loss 1.56152, tune MAE 177.6 m {2: 104.0, 4: 160.7, 8: 268.1}
+[T500_E1] epoch 39: loss 1.56956, tune MAE 176.4 m {2: 103.1, 4: 159.5, 8: 266.5}
+[T500_E1] epoch 40: loss 1.56184, tune MAE 177.1 m {2: 103.7, 4: 160.2, 8: 267.3}
+[T500_E1] epoch 41: loss 1.55948, tune MAE 176.4 m {2: 102.9, 4: 159.7, 8: 266.6}
+[T500_E1] epoch 42: loss 1.62211, tune MAE 177.4 m {2: 104.5, 4: 160.6, 8: 267.3}
+[T500_E1] epoch 43: loss 1.58684, tune MAE 176.6 m {2: 103.4, 4: 159.9, 8: 266.4}
+[T500_E1] epoch 44: loss 1.54351, tune MAE 176.4 m {2: 103.2, 4: 159.6, 8: 266.4}
+[T500_E1] epoch 45: loss 1.54512, tune MAE 176.6 m {2: 103.2, 4: 159.7, 8: 266.8}
+[T500_E1] epoch 46: loss 1.55568, tune MAE 175.9 m {2: 102.4, 4: 159.2, 8: 266.1}
+[T500_E1] epoch 47: loss 1.52538, tune MAE 176.0 m {2: 102.6, 4: 159.2, 8: 266.2}
+[T500_E1] epoch 48: loss 1.56970, tune MAE 175.8 m {2: 102.2, 4: 159.2, 8: 266.0}
+[T500_E1] epoch 49: loss 1.56876, tune MAE 175.8 m {2: 102.2, 4: 159.1, 8: 266.1} *
+[T500_E1] epoch 50: loss 1.63030, tune MAE 176.0 m {2: 102.4, 4: 159.3, 8: 266.3}
+[T500_E1] epoch 51: loss 1.60214, tune MAE 176.0 m {2: 102.5, 4: 159.2, 8: 266.1}
+[T500_E1] epoch 52: loss 1.59678, tune MAE 176.2 m {2: 102.4, 4: 159.4, 8: 266.6}
+[T500_E1] epoch 53: loss 1.54722, tune MAE 176.0 m {2: 102.5, 4: 159.3, 8: 266.3}
+[T500_E1] epoch 54: loss 1.56891, tune MAE 175.9 m {2: 102.3, 4: 159.2, 8: 266.2}
+[T500_E1] epoch 55: loss 1.57912, tune MAE 175.8 m {2: 102.2, 4: 159.1, 8: 266.2}
+[T500_E1] epoch 56: loss 1.56005, tune MAE 175.9 m {2: 102.3, 4: 159.1, 8: 266.2}
+[T500_E1] epoch 57: loss 1.61254, tune MAE 175.9 m {2: 102.3, 4: 159.1, 8: 266.2}
+[T500_E1] epoch 58: loss 1.58305, tune MAE 175.9 m {2: 102.2, 4: 159.1, 8: 266.3}
+[T500_E1] epoch 59: loss 1.58906, tune MAE 175.8 m {2: 102.2, 4: 159.1, 8: 266.2}
+[T500_E1] epoch 60: loss 1.60820, tune MAE 175.8 m {2: 102.2, 4: 159.1, 8: 266.2}
+[T500_E1] best tune MAE 175.8 m -> D:\NSYSU\時空資料庫\Final\project\runs\T500_E1\best.pt
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[T500_KE1] 500 training trips; epoch 0 (before training): tune MAE 206.3 m {2: 122.8, 4: 181.6, 8: 314.4}
+[T500_KE1] epoch 1: loss 1.89556, tune MAE 188.8 m {2: 112.9, 4: 167.7, 8: 285.8} *
+[T500_KE1] epoch 2: loss 1.64482, tune MAE 183.9 m {2: 109.4, 4: 164.2, 8: 278.1} *
+[T500_KE1] epoch 3: loss 1.60232, tune MAE 182.0 m {2: 107.7, 4: 162.9, 8: 275.3} *
+[T500_KE1] epoch 4: loss 1.65282, tune MAE 182.7 m {2: 108.7, 4: 163.9, 8: 275.5}
+[T500_KE1] epoch 5: loss 1.58696, tune MAE 180.2 m {2: 106.9, 4: 161.4, 8: 272.5} *
+[T500_KE1] epoch 6: loss 1.61386, tune MAE 180.2 m {2: 106.7, 4: 161.4, 8: 272.6} *
+[T500_KE1] epoch 7: loss 1.52576, tune MAE 180.2 m {2: 106.8, 4: 161.6, 8: 272.3}
+[T500_KE1] epoch 8: loss 1.61236, tune MAE 179.1 m {2: 105.7, 4: 160.6, 8: 270.8} *
+[T500_KE1] epoch 9: loss 1.59212, tune MAE 179.4 m {2: 105.9, 4: 160.9, 8: 271.4}
+[T500_KE1] epoch 10: loss 1.54946, tune MAE 179.2 m {2: 105.8, 4: 160.7, 8: 271.2}
+[T500_KE1] epoch 11: loss 1.54969, tune MAE 179.2 m {2: 105.6, 4: 160.5, 8: 271.4}
+[T500_KE1] epoch 12: loss 1.52621, tune MAE 179.8 m {2: 106.7, 4: 161.0, 8: 271.6}
+[T500_KE1] epoch 13: loss 1.50548, tune MAE 178.6 m {2: 105.3, 4: 160.3, 8: 270.3} *
+[T500_KE1] epoch 14: loss 1.59653, tune MAE 179.5 m {2: 106.3, 4: 161.1, 8: 271.1}
+[T500_KE1] epoch 15: loss 1.57573, tune MAE 179.5 m {2: 106.0, 4: 161.3, 8: 271.1}
+[T500_KE1] epoch 16: loss 1.51583, tune MAE 179.1 m {2: 105.4, 4: 160.9, 8: 271.0}
+[T500_KE1] epoch 17: loss 1.60425, tune MAE 179.6 m {2: 106.2, 4: 161.2, 8: 271.4}
+[T500_KE1] epoch 18: loss 1.50753, tune MAE 179.6 m {2: 106.0, 4: 161.0, 8: 271.7}
+[T500_KE1] epoch 19: loss 1.56940, tune MAE 179.5 m {2: 106.1, 4: 161.1, 8: 271.3}
+[T500_KE1] epoch 20: loss 1.60191, tune MAE 180.1 m {2: 106.4, 4: 161.6, 8: 272.2}
+[T500_KE1] epoch 21: loss 1.51298, tune MAE 179.9 m {2: 106.7, 4: 161.5, 8: 271.4}
+[T500_KE1] epoch 22: loss 1.55151, tune MAE 180.6 m {2: 107.3, 4: 162.2, 8: 272.1}
+[T500_KE1] epoch 23: loss 1.61457, tune MAE 180.3 m {2: 106.8, 4: 161.8, 8: 272.2}
+[T500_KE1] epoch 24: loss 1.52299, tune MAE 180.4 m {2: 106.8, 4: 161.8, 8: 272.8}
+[T500_KE1] epoch 25: loss 1.47551, tune MAE 179.7 m {2: 106.0, 4: 161.0, 8: 272.0}
+[T500_KE1] epoch 26: loss 1.52031, tune MAE 180.4 m {2: 106.7, 4: 161.8, 8: 272.7}
+[T500_KE1] epoch 27: loss 1.56406, tune MAE 180.5 m {2: 107.0, 4: 161.8, 8: 272.8}
+[T500_KE1] epoch 28: loss 1.50787, tune MAE 180.2 m {2: 106.6, 4: 161.9, 8: 272.2}
+[T500_KE1] epoch 29: loss 1.54598, tune MAE 180.2 m {2: 106.5, 4: 161.7, 8: 272.4}
+[T500_KE1] epoch 30: loss 1.54242, tune MAE 180.3 m {2: 106.6, 4: 161.5, 8: 272.8}
+[T500_KE1] epoch 31: loss 1.59525, tune MAE 180.8 m {2: 107.2, 4: 162.2, 8: 273.0}
+[T500_KE1] epoch 32: loss 1.48548, tune MAE 180.4 m {2: 106.5, 4: 161.8, 8: 272.7}
+[T500_KE1] epoch 33: loss 1.57544, tune MAE 180.6 m {2: 106.8, 4: 161.8, 8: 273.0}
+[T500_KE1] epoch 34: loss 1.49233, tune MAE 180.7 m {2: 106.9, 4: 162.0, 8: 273.2}
+[T500_KE1] epoch 35: loss 1.56250, tune MAE 180.4 m {2: 106.6, 4: 161.9, 8: 272.8}
+[T500_KE1] epoch 36: loss 1.52758, tune MAE 180.6 m {2: 106.8, 4: 161.9, 8: 273.2}
+[T500_KE1] epoch 37: loss 1.57755, tune MAE 180.8 m {2: 107.0, 4: 162.2, 8: 273.3}
+[T500_KE1] epoch 38: loss 1.50427, tune MAE 180.6 m {2: 106.8, 4: 162.1, 8: 272.9}
+[T500_KE1] epoch 39: loss 1.51219, tune MAE 181.1 m {2: 107.5, 4: 162.5, 8: 273.4}
+[T500_KE1] epoch 40: loss 1.50469, tune MAE 180.7 m {2: 106.7, 4: 162.1, 8: 273.2}
+[T500_KE1] epoch 41: loss 1.50417, tune MAE 181.0 m {2: 107.2, 4: 162.5, 8: 273.5}
+[T500_KE1] epoch 42: loss 1.56157, tune MAE 181.2 m {2: 107.2, 4: 162.6, 8: 273.6}
+[T500_KE1] epoch 43: loss 1.52909, tune MAE 180.8 m {2: 107.0, 4: 162.3, 8: 273.2}
+[T500_KE1] epoch 44: loss 1.48830, tune MAE 180.7 m {2: 106.8, 4: 162.1, 8: 273.2}
+[T500_KE1] epoch 45: loss 1.48929, tune MAE 180.9 m {2: 106.8, 4: 162.4, 8: 273.5}
+[T500_KE1] epoch 46: loss 1.49927, tune MAE 180.9 m {2: 106.9, 4: 162.4, 8: 273.4}
+[T500_KE1] epoch 47: loss 1.47068, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.8}
+[T500_KE1] epoch 48: loss 1.51183, tune MAE 180.9 m {2: 106.9, 4: 162.4, 8: 273.4}
+[T500_KE1] epoch 49: loss 1.51270, tune MAE 181.0 m {2: 106.9, 4: 162.5, 8: 273.6}
+[T500_KE1] epoch 50: loss 1.56886, tune MAE 180.9 m {2: 106.9, 4: 162.4, 8: 273.4}
+[T500_KE1] epoch 51: loss 1.54250, tune MAE 180.9 m {2: 106.9, 4: 162.4, 8: 273.4}
+[T500_KE1] epoch 52: loss 1.53822, tune MAE 181.0 m {2: 106.9, 4: 162.5, 8: 273.7}
+[T500_KE1] epoch 53: loss 1.49230, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] epoch 54: loss 1.51238, tune MAE 180.9 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] epoch 55: loss 1.52086, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.7}
+[T500_KE1] epoch 56: loss 1.50466, tune MAE 180.9 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] epoch 57: loss 1.55263, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] epoch 58: loss 1.52772, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] epoch 59: loss 1.53101, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] epoch 60: loss 1.55085, tune MAE 181.0 m {2: 106.9, 4: 162.4, 8: 273.6}
+[T500_KE1] best tune MAE 178.6 m -> D:\NSYSU\時空資料庫\Final\project\runs\T500_KE1\best.pt
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+[T500_E3] 500 training trips; epoch 0 (before training): tune MAE 5371.7 m {2: 5422.5, 4: 5359.8, 8: 5332.8}
+[T500_E3] epoch 1: loss 35.14387, tune MAE 3038.0 m {2: 2807.1, 4: 3038.8, 8: 3268.2} *
+[T500_E3] epoch 2: loss 19.90735, tune MAE 2045.6 m {2: 1639.0, 4: 2084.8, 8: 2413.0} *
+[T500_E3] epoch 3: loss 14.76779, tune MAE 1588.1 m {2: 1254.9, 4: 1606.2, 8: 1903.4} *
+[T500_E3] epoch 4: loss 12.67169, tune MAE 1011.4 m {2: 850.5, 4: 1010.3, 8: 1173.4} *
+[T500_E3] epoch 5: loss 9.66004, tune MAE 905.9 m {2: 871.4, 4: 897.6, 8: 948.7} *
+[T500_E3] epoch 6: loss 7.98086, tune MAE 669.2 m {2: 520.1, 4: 666.5, 8: 820.9} *
+[T500_E3] epoch 7: loss 6.51597, tune MAE 540.4 m {2: 485.7, 4: 517.5, 8: 617.9} *
+[T500_E3] epoch 8: loss 6.05616, tune MAE 380.2 m {2: 337.8, 4: 344.6, 8: 458.2} *
+[T500_E3] epoch 9: loss 5.03987, tune MAE 770.5 m {2: 773.8, 4: 745.2, 8: 792.6}
+[T500_E3] epoch 10: loss 5.79918, tune MAE 787.9 m {2: 773.9, 4: 784.8, 8: 805.1}
+[T500_E3] epoch 11: loss 5.27826, tune MAE 427.8 m {2: 365.7, 4: 403.9, 8: 513.8}
+[T500_E3] epoch 12: loss 4.45733, tune MAE 614.7 m {2: 700.6, 4: 561.5, 8: 582.0}
+[T500_E3] epoch 13: loss 5.35120, tune MAE 742.8 m {2: 759.1, 4: 724.3, 8: 744.9}
+[T500_E3] epoch 14: loss 4.45780, tune MAE 565.3 m {2: 622.1, 4: 531.4, 8: 542.4}
+[T500_E3] epoch 15: loss 3.96818, tune MAE 355.5 m {2: 287.6, 4: 338.6, 8: 440.2} *
+[T500_E3] epoch 16: loss 3.62032, tune MAE 290.5 m {2: 230.4, 4: 272.8, 8: 368.2} *
+[T500_E3] epoch 17: loss 4.17556, tune MAE 657.9 m {2: 599.3, 4: 647.0, 8: 727.3}
+[T500_E3] epoch 18: loss 3.98288, tune MAE 420.2 m {2: 418.0, 4: 389.7, 8: 453.0}
+[T500_E3] epoch 19: loss 3.61431, tune MAE 254.6 m {2: 182.0, 4: 235.0, 8: 346.7} *
+[T500_E3] epoch 20: loss 3.49966, tune MAE 328.4 m {2: 304.0, 4: 307.0, 8: 374.1}
+[T500_E3] epoch 21: loss 3.18443, tune MAE 265.3 m {2: 194.1, 4: 241.9, 8: 359.9}
+[T500_E3] epoch 22: loss 3.37719, tune MAE 282.0 m {2: 216.8, 4: 268.9, 8: 360.2}
+[T500_E3] epoch 23: loss 2.96284, tune MAE 405.0 m {2: 356.3, 4: 390.2, 8: 468.5}
+[T500_E3] epoch 24: loss 3.17366, tune MAE 401.7 m {2: 394.1, 4: 382.0, 8: 429.1}
+[T500_E3] epoch 25: loss 3.02200, tune MAE 232.3 m {2: 168.2, 4: 214.6, 8: 314.1} *
+[T500_E3] epoch 26: loss 2.97367, tune MAE 296.3 m {2: 201.2, 4: 287.9, 8: 399.9}
+[T500_E3] epoch 27: loss 2.57084, tune MAE 526.8 m {2: 478.0, 4: 517.2, 8: 585.1}
+[T500_E3] epoch 28: loss 2.96368, tune MAE 242.9 m {2: 181.1, 4: 223.0, 8: 324.6}
+[T500_E3] epoch 29: loss 2.57609, tune MAE 266.9 m {2: 223.5, 4: 240.6, 8: 336.7}
+[T500_E3] epoch 30: loss 2.56314, tune MAE 293.7 m {2: 257.3, 4: 274.5, 8: 349.1}
+[T500_E3] epoch 31: loss 2.56860, tune MAE 273.6 m {2: 227.7, 4: 256.5, 8: 336.5}
+[T500_E3] epoch 32: loss 2.50122, tune MAE 351.6 m {2: 281.5, 4: 344.8, 8: 428.4}
+[T500_E3] epoch 33: loss 2.52911, tune MAE 232.9 m {2: 177.4, 4: 210.6, 8: 310.7}
+[T500_E3] epoch 34: loss 2.29598, tune MAE 283.4 m {2: 245.6, 4: 262.7, 8: 341.9}
+[T500_E3] epoch 35: loss 2.33373, tune MAE 257.9 m {2: 208.7, 4: 240.2, 8: 324.9}
+[T500_E3] epoch 36: loss 2.11436, tune MAE 223.7 m {2: 156.5, 4: 208.0, 8: 306.7} *
+[T500_E3] epoch 37: loss 2.23601, tune MAE 381.7 m {2: 411.1, 4: 352.5, 8: 381.6}
+[T500_E3] epoch 38: loss 2.30846, tune MAE 217.9 m {2: 156.0, 4: 199.3, 8: 298.4} *
+[T500_E3] epoch 39: loss 2.01713, tune MAE 232.1 m {2: 170.0, 4: 217.1, 8: 309.2}
+[T500_E3] epoch 40: loss 2.03244, tune MAE 232.2 m {2: 166.3, 4: 215.9, 8: 314.4}
+[T500_E3] epoch 41: loss 1.95707, tune MAE 212.5 m {2: 145.7, 4: 194.0, 8: 297.7} *
+[T500_E3] epoch 42: loss 1.96765, tune MAE 237.0 m {2: 182.3, 4: 217.0, 8: 311.7}
+[T500_E3] epoch 43: loss 1.96788, tune MAE 221.1 m {2: 162.0, 4: 202.4, 8: 298.9}
+[T500_E3] epoch 44: loss 1.90420, tune MAE 213.1 m {2: 146.8, 4: 196.2, 8: 296.3}
+[T500_E3] epoch 45: loss 1.87393, tune MAE 206.8 m {2: 138.2, 4: 191.2, 8: 291.0} *
+[T500_E3] epoch 46: loss 1.82148, tune MAE 217.4 m {2: 151.9, 4: 199.4, 8: 300.9}
+[T500_E3] epoch 47: loss 1.77934, tune MAE 204.3 m {2: 133.1, 4: 188.3, 8: 291.5} *
+[T500_E3] epoch 48: loss 1.79700, tune MAE 205.6 m {2: 139.2, 4: 189.5, 8: 288.1}
+[T500_E3] epoch 49: loss 1.77599, tune MAE 203.6 m {2: 134.2, 4: 187.3, 8: 289.2} *
+[T500_E3] epoch 50: loss 1.83190, tune MAE 200.4 m {2: 129.6, 4: 182.9, 8: 288.8} *
+[T500_E3] epoch 51: loss 1.79402, tune MAE 202.4 m {2: 132.1, 4: 185.3, 8: 289.8}
+[T500_E3] epoch 52: loss 1.77018, tune MAE 202.3 m {2: 133.6, 4: 186.2, 8: 287.1}
+[T500_E3] epoch 53: loss 1.72211, tune MAE 200.1 m {2: 129.6, 4: 183.6, 8: 287.2} *
+[T500_E3] epoch 54: loss 1.73795, tune MAE 199.5 m {2: 128.1, 4: 182.3, 8: 288.1} *
+[T500_E3] epoch 55: loss 1.73698, tune MAE 198.9 m {2: 128.9, 4: 182.8, 8: 285.1} *
+[T500_E3] epoch 56: loss 1.72079, tune MAE 199.4 m {2: 128.4, 4: 182.5, 8: 287.1}
+[T500_E3] epoch 57: loss 1.76532, tune MAE 198.7 m {2: 127.7, 4: 182.5, 8: 285.9} *
+[T500_E3] epoch 58: loss 1.73440, tune MAE 198.6 m {2: 127.4, 4: 182.0, 8: 286.4} *
+[T500_E3] epoch 59: loss 1.73953, tune MAE 198.7 m {2: 127.2, 4: 181.9, 8: 286.9}
+[T500_E3] epoch 60: loss 1.76061, tune MAE 198.6 m {2: 127.0, 4: 181.9, 8: 286.8} *
+[T500_E3] best tune MAE 198.6 m -> D:\NSYSU\時空資料庫\Final\project\runs\T500_E3\best.pt

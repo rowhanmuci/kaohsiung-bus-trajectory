@@ -1,0 +1,39 @@
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+500 test trips (taipei); sigma_z 5.51 m, beta 50.0 m, sigma_a 0.1 m/s2 (HW1)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+  300/1500 trip-runs
+  600/1500 trip-runs
+  900/1500 trip-runs
+  1200/1500 trip-runs
+  1500/1500 trip-runs
+           size   mean
+k method              
+2 hmm     16184   88.8
+  kalman  16184  104.0
+  linear  16184   99.5
+  spline  16184  102.2
+4 hmm     24291  126.3
+  kalman  24291  148.8
+  linear  24291  151.5
+  spline  24291  148.5
+8 hmm     28351  198.5
+  kalman  28351  248.5
+  linear  28351  254.2
+  spline  28351  248.7
+-> D:\NSYSU\時空資料庫\Final\project\runs\eval_taipei\baseline_errors.parquet

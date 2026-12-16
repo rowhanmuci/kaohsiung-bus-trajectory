@@ -1,0 +1,18 @@
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+0.0% of rows have no TDX route shape (left out of within_30m_route)
+  k                    method     n     MAE    RMSE  median     P90  along_MAE  cross_MAE  on_road_15m  within_30m_route
+r50                       hmm 13406 157.474 219.878 119.993 327.744    128.017     57.505        0.987             0.802
+r50 unitraj_F150_E1_lr1e-3_s1 13406 174.099 220.337 141.279 341.505    127.340     88.964        0.475             0.367
+r50    unitraj_F150_E1_lr1e-3 13406 174.943 221.376 143.309 340.975    127.985     89.663        0.456             0.354
+r50 unitraj_F150_E1_lr1e-3_s2 13406 175.476 221.531 143.383 340.216    128.453     89.724        0.461             0.359
+r50 unitraj_F150_E3_lr1e-3_s2 13406 178.066 225.546 144.561 352.285    130.528     90.592        0.458             0.356
+r50 unitraj_F150_E2_lr1e-3_s1 13406 178.799 228.405 144.585 351.672    129.960     92.502        0.465             0.362
+r50 unitraj_F150_E3_lr1e-3_s1 13406 179.672 228.771 145.843 353.567    131.052     92.253        0.459             0.358
+r50    unitraj_F150_E2_lr1e-3 13406 181.213 235.336 146.263 352.519    132.130     93.070        0.468             0.370
+r50 unitraj_F150_E2_lr1e-3_s2 13406 182.364 240.677 145.749 354.108    132.273     94.516        0.464             0.364
+r50                    linear 13406 183.603 235.796 150.279 362.933    132.277     94.693        0.515             0.398
+r50    unitraj_zeroshot_dt/20 13406 186.487 236.250 152.128 358.609    138.166     93.039        0.440             0.334
+r50           unitraj_E3_long 13406 187.894 242.898 149.349 377.439    142.790     88.861        0.460             0.374
+r50                    spline 13406 191.686 243.817 155.384 372.136    144.328     91.734        0.464             0.362
+r50                    kalman 13406 216.297 278.623 171.242 422.574    161.402    105.644        0.444             0.326

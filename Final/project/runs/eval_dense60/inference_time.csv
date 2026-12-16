@@ -1,0 +1,10 @@
+method,device,trips,trip_runs,seconds,ms_per_trip_run,gpu,cpu
+UniTraj,"GPU, batch 256",497,1491,0.366,0.25,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+UniTraj,"GPU, batch 1",100,300,2.826,9.42,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+UniTraj,"CPU 1 thread, batch 256",497,1491,22.694,15.22,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+UniTraj,"CPU 8 threads, batch 256",497,1491,6.819,4.57,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+HMM road network load,CPU 1 process,0,0,5.447,,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+HMM,CPU 1 process,100,300,51.115,170.38,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+Kalman,CPU 1 process,100,300,0.52,1.73,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+spline,CPU 1 process,100,300,0.255,0.85,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor
+linear,CPU 1 process,100,300,0.176,0.59,NVIDIA GeForce RTX 5070,AMD Ryzen 7 7700 8-Core Processor

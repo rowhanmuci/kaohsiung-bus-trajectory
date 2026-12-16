@@ -1,0 +1,20 @@
+C:\Users\User\miniconda3\envs\ml\lib\site-packages\timm\models\layers\__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+{'method': 'UniTraj', 'device': 'GPU, batch 256', 'trips': 497, 'trip_runs': 1491, 'seconds': 0.4, 'ms_per_trip_run': 0.27}
+{'method': 'UniTraj', 'device': 'GPU, batch 1', 'trips': 100, 'trip_runs': 300, 'seconds': 3.162, 'ms_per_trip_run': 10.54}
+{'method': 'UniTraj', 'device': 'CPU 1 thread, batch 256', 'trips': 497, 'trip_runs': 1491, 'seconds': 22.047, 'ms_per_trip_run': 14.79}
+{'method': 'UniTraj', 'device': 'CPU 8 threads, batch 256', 'trips': 497, 'trip_runs': 1491, 'seconds': 6.768, 'ms_per_trip_run': 4.54}
+{'method': 'HMM road network load', 'device': 'CPU 1 process', 'trips': 0, 'trip_runs': 0, 'seconds': 5.735, 'ms_per_trip_run': nan}
+{'method': 'HMM', 'device': 'CPU 1 process', 'trips': 100, 'trip_runs': 300, 'seconds': 51.285, 'ms_per_trip_run': 170.95}
+{'method': 'Kalman', 'device': 'CPU 1 process', 'trips': 100, 'trip_runs': 300, 'seconds': 0.837, 'ms_per_trip_run': 2.79}
+{'method': 'linear', 'device': 'CPU 1 process', 'trips': 100, 'trip_runs': 300, 'seconds': 0.283, 'ms_per_trip_run': 0.94}
+               method                   device  trips  trip_runs  seconds  ms_per_trip_run                     gpu                               cpu
+              UniTraj           GPU, batch 256    497       1491    0.400             0.27 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+              UniTraj             GPU, batch 1    100        300    3.162            10.54 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+              UniTraj  CPU 1 thread, batch 256    497       1491   22.047            14.79 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+              UniTraj CPU 8 threads, batch 256    497       1491    6.768             4.54 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+HMM road network load            CPU 1 process      0          0    5.735              NaN NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+                  HMM            CPU 1 process    100        300   51.285           170.95 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+               Kalman            CPU 1 process    100        300    0.837             2.79 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+               linear            CPU 1 process    100        300    0.283             0.94 NVIDIA GeForce RTX 5070 AMD Ryzen 7 7700 8-Core Processor
+-> D:\NSYSU\時空資料庫\Final\project\runs\eval_dense60\inference_time.csv

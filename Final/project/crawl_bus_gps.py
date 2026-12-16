@@ -1,18 +1,23 @@
-"""Collect Kaohsiung city-bus positions (TDX A1) every 20 s for the final project.
+"""Collect city-bus positions (TDX A1) for the final project: Kaohsiung every 20 s, Taipei every 15 s.
 
 Why 20 s: Kaohsiung's source publishes a new batch every 30 s (SrcUpdateTime advances by 30 s; one value per
 response) and each bus reports about every 20 s, so a fresh fix per bus arrives every 20-40 s (median 30 s).
 Polling faster than the 30 s batch cycle misses no batch; 20 s is 3 calls/min, under the basic member's
 5 calls/min per key. HW1 polled every 60 s and kept only every second batch.
 
+Taipei (cross-city test, 2026-12-04): a probe on 12-03 (12 polls, 15 s apart) found a new SrcUpdateTime at every
+poll (batch cycle <= 15 s) and per-bus fixes mostly every 20 s, some faster; 15 s polling (4 calls/min) keeps
+nearly every fix and stays under the limit (tdx.py also enforces >= 12.5 s between calls).
+
 Reuses HW1's TDX client (credentials from the project .env, never printed) and its snapshot / logging helpers.
-Each response is saved untouched, as in HW1:
-  Final/project/data/raw/bus_gps_kaohsiung/<YYYYMMDD>/<HHMMSS>.json.gz
-  Final/project/data/raw/bus_gps_kaohsiung/logs/crawl_<YYYYMMDD>.log   (one line per poll, with the batch time)
+Each response is saved untouched, as in HW1 (<city> = kaohsiung, taipei):
+  Final/project/data/raw/bus_gps_<city>/<YYYYMMDD>/<HHMMSS>.json.gz
+  Final/project/data/raw/bus_gps_<city>/logs/crawl_<YYYYMMDD>.log   (one line per poll, with the batch time)
 
 Usage:
   python crawl_bus_gps.py --minutes 2                     # quick test
   python crawl_bus_gps.py --from 06:00 --until 21:00      # daily window (Task Scheduler)
+  python crawl_bus_gps.py --city Taipei --interval 15 --from 06:00 --until 21:00
 """
 import argparse
 import sys
@@ -26,8 +31,8 @@ from crawl_tdx_live import DATASETS, Logger, n_records, save_snapshot, window  #
 from keepawake import keep_awake  # noqa: E402
 from tdx import TDX  # noqa: E402
 
-ENDPOINT = DATASETS["bus_gps"]  # /v2/Bus/RealTimeByFrequency/City/Kaohsiung
-RAW = HERE / "data" / "raw" / "bus_gps_kaohsiung"
+ENDPOINT = DATASETS["bus_gps"].rsplit("/", 1)[0] + "/{city}"  # /v2/Bus/RealTimeByFrequency/City/{city}
+RAW = HERE / "data" / "raw"
 
 
 def batch_time(payload):
@@ -43,9 +48,12 @@ def main():
     parser.add_argument("--stop-at", help='stop at this local time, e.g. "2026-12-06 21:00"')
     parser.add_argument("--from", dest="from_", help="HH:MM: if started earlier, wait until then (today)")
     parser.add_argument("--until", help='HH:MM: stop at this time today ("24:00" = midnight)')
-    parser.add_argument("--interval", type=float, default=20, help="seconds between polls (keep it under 30)")
-    parser.add_argument("--out", type=Path, default=RAW, help="output folder")
+    parser.add_argument("--city", default="Kaohsiung", help="TDX city name, e.g. Kaohsiung, Taipei")
+    parser.add_argument("--interval", type=float, default=20, help="seconds between polls (under the batch cycle)")
+    parser.add_argument("--out", type=Path, help="output folder (default data/raw/bus_gps_<city>)")
     args = parser.parse_args()
+    args.out = args.out or RAW / f"bus_gps_{args.city.lower()}"
+    endpoint = ENDPOINT.format(city=args.city)
     start, deadline = window(args, parser)
     log = Logger(args.out / "logs")
     if datetime.now() >= deadline:
@@ -59,12 +67,12 @@ def main():
     tdx = TDX()
     polls = errors = batches = 0
     last_batch = None
-    log(f"start bus_gps: polling every {args.interval:.0f}s until {deadline:%Y-%m-%d %H:%M} -> {args.out}")
+    log(f"start bus_gps {args.city}: polling every {args.interval:.0f}s until {deadline:%Y-%m-%d %H:%M} -> {args.out}")
     while datetime.now() < deadline:
         started = time.time()
         fetched_at = datetime.now()
         try:
-            payload = tdx.get(ENDPOINT)
+            payload = tdx.get(endpoint)
             path = save_snapshot(args.out, payload, fetched_at)
             polls += 1
             batch = batch_time(payload)

@@ -1,0 +1,21 @@
+{
+  "name": "Dense_E1",
+  "init": "pretrained",
+  "dt_scale": 20.0,
+  "init_from": null,
+  "loss": "dist",
+  "lr": 0.001,
+  "warmup_epochs": 1.0,
+  "clip": 1.0,
+  "weight_decay": 0.01,
+  "batch": 64,
+  "epochs": 150,
+  "patience": 150,
+  "data": "trips_dense.pkl",
+  "all_trips": false,
+  "max_train": null,
+  "epoch_steps": null,
+  "seed": 0,
+  "gap_mask": true,
+  "n_train": 12955
+}

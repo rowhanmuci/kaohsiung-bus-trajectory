@@ -5,6 +5,8 @@ what they were trained on: (lng, lat) minus the trip's first fix, normalised wit
 200 positions; the interval of each fix is the seconds since the previous fix (0 for the first and for padding).
 
 Masking follows HW1's evaluation (repair_eval.keep_mask): keep every k-th fix plus the last, reconstruct the rest.
+RANDOM ("r50") is the paper's recovery setting instead: half of the fixes (n // 2) masked at random, the first and
+the last kept; at evaluation the draw is seeded by the trip id, so every method sees the same mask.
 The model's encoder needs the same number of masked positions for every trajectory in a batch, so (as in the
 official dataset) the count is topped up with padding positions; real visible fixes always stay visible.
 """
@@ -20,12 +22,25 @@ HW1_SCRIPTS = ROOT / "HW1" / "scripts"
 REPO = PROJECT / "UniTraj"                               # official code + model.pt
 DATA = PROJECT / "data" / "processed"
 RUNS = PROJECT / "runs"
+STATIC = PROJECT / "data" / "static"
+# per city: OSM drive network (HMM map matching, on-road share) and TDX route shapes (within-30 m-of-route share)
+NETWORK = {"kaohsiung": ROOT / "HW1" / "data" / "static" / "osm" / "kaohsiung_drive.graphml",
+           "taipei": STATIC / "osm" / "taipei_drive.graphml"}
+SHAPES = {"kaohsiung": ROOT / "HW1" / "data" / "static" / "tdx_bus_shape_kaohsiung.json",
+          "taipei": STATIC / "tdx_bus_shape_taipei.json"}
+
+
+def city_of(data):
+    """City of a trip table under data/processed/ (trips_taipei*.pkl: Taipei; the rest: Kaohsiung)."""
+    return "taipei" if data.startswith("trips_taipei") else "kaohsiung"
 
 L = 200            # positions per trajectory (padding length), as in pre-training
 MAX_TRIP = 190     # longer training trips are cut into chunks, leaving padding slots to top up the mask count
 MEAN = np.array([5.3311563533497974e-05, -7.49477039789781e-05])   # repo Normalize defaults (degrees)
 STD = np.array([0.049923088401556015, 0.040688566863536835])
 KS = (2, 4, 8)     # sparsity levels: keep 1 of every k fixes
+RANDOM = "r50"     # mask code for random masking of 50% of the fixes
+RANDOM_SEED = 50
 
 _spec = importlib.util.spec_from_file_location("unitraj_model", REPO / "utils" / "unitraj.py")
 unitraj = importlib.util.module_from_spec(_spec)
@@ -66,6 +81,18 @@ def keep_mask(n, k, offset=0):
     return keep
 
 
+def visible(trip, k, rng=None):
+    """Keep mask of one trip. k an int: every k-th fix (random offset if rng is given, else HW1's); k == RANDOM:
+    n // 2 of the fixes between the first and the last masked at random (rng, or a draw seeded by the trip id)."""
+    n = len(trip["t"])
+    if k == RANDOM:
+        r = rng if rng is not None else np.random.default_rng([RANDOM_SEED, int(trip["trip_id"])])
+        keep = np.ones(n, bool)
+        keep[1 + r.choice(n - 2, n // 2, replace=False)] = False
+        return keep
+    return keep_mask(n, k, int(rng.integers(k)) if rng is not None else 0)
+
+
 def make_batch(trips, k, rng=None):
     """Model inputs for trips that share one sparsity k.
 
@@ -81,7 +108,7 @@ def make_batch(trips, k, rng=None):
     keeps = []
     for b, tr in enumerate(trips):
         n = len(tr["t"])
-        keep = keep_mask(n, k, int(rng.integers(k)) if rng is not None else 0)
+        keep = visible(tr, k, rng)
         X[b, :, :n] = ((tr["ll"] - tr["ll"][0] - MEAN) / STD).T
         IV[b, 1:n] = np.diff(tr["t"])
         W[b, :n] = ~keep

@@ -1,0 +1,17 @@
+{
+  "name": "E2_noscale",
+  "init": "pretrained",
+  "dt_scale": 1.0,
+  "loss": "dist",
+  "lr": 3e-05,
+  "warmup_epochs": 1.0,
+  "clip": 1.0,
+  "weight_decay": 0.01,
+  "batch": 64,
+  "epochs": 60,
+  "patience": 10,
+  "all_trips": false,
+  "max_train": null,
+  "seed": 0,
+  "n_train": 9449
+}
